@@ -1,0 +1,1304 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Der Große Preis · Chemie</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1530;--panel:#172748;--ink:#f7f9ff;--muted:#c5d5ef;--accent:#f9ca63;--line:#526b90;--green:#80e7b6;font-size:18px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+*{box-sizing:border-box}html{min-height:100%}body{margin:0;background:#0b1530;color:var(--ink);font:1rem/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;overflow-wrap:break-word}main{max-width:1600px;margin:auto;padding:16px 22px 24px;padding-bottom:max(24px,env(safe-area-inset-bottom))}h1,h2,p{margin:0}button,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:11px;background:#233a60;color:var(--ink);padding:10px 14px;min-height:46px;font-weight:650;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}button:disabled{cursor:default;opacity:.5}button.primary{background:var(--accent);color:#15213b;border-color:transparent}button.good{background:#17664e;border-color:#339879}button.danger{background:#643753}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.eyebrow{font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:750}.top h1{font-size:clamp(28px,3.8vw,52px);letter-spacing:-.03em;line-height:1.13}.sub{color:var(--muted);font-size:.85rem}.teams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}.team{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:8px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center;min-width:0}.team.active{border-color:var(--accent)}.team input{min-width:0;width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font-size:1rem;font-weight:700;padding:5px 0;opacity:1}.team input:disabled{-webkit-text-fill-color:var(--ink);opacity:1;border:0}.team .score{font-size:clamp(24px,3vw,40px);font-weight:800;font-variant-numeric:tabular-nums}.team small{grid-column:1/-1;color:var(--muted);font-size:.76rem;min-height:1em}.team.active small{color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.category{display:grid;grid-template-rows:66px repeat(5,minmax(52px,1fr));gap:8px;min-width:0}.catname{display:grid;place-items:center;text-align:center;padding:6px 5px;font-weight:800;font-size:clamp(16px,1.8vw,25px);line-height:1.18;background:#1a3055;border:1px solid var(--line);border-radius:10px;overflow-wrap:normal;hyphens:auto}.tile{min-height:56px;font-size:clamp(26px,3.5vw,48px);font-weight:850;font-variant-numeric:tabular-nums;background:var(--tile);color:#132039;border:0;box-shadow:0 3px 0 #0004;letter-spacing:-.03em;padding:4px}.tile:disabled{background:#233652;color:#aabed9;box-shadow:none;opacity:1}.status{display:flex;gap:12px;justify-content:space-between;align-items:center;margin:10px 0;flex-wrap:wrap}.tools,.actions,.clock-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 24px;min-width:0}.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}.qtop>div{min-width:0}.badge{color:var(--accent);font-weight:800;font-size:1.12rem}.clock{font-size:2rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1;margin-bottom:4px}.clock.expired{color:#ff9797}.clock-controls button{font-size:.9rem;min-height:44px;padding:7px 12px}.qbody{min-width:0;margin:18px 0}.qtext{font-size:clamp(1.55rem,3.1vw,2.4rem);line-height:1.37;font-weight:650;white-space:pre-wrap;overflow-wrap:break-word;min-width:0}.qtext.with-visual{font-size:clamp(1.45rem,2.8vw,2rem)}.visual{width:100%;max-width:680px;margin:16px auto 0;background:#f6f9ff;border-radius:12px;padding:10px;color:#0f2542;min-width:0}.visual svg{display:block;width:100%;height:auto}.answer{border-left:5px solid var(--green);padding:16px 18px;background:#102e36;border-radius:0 10px 10px 0;margin:16px 0;font-size:clamp(1.2rem,2.2vw,1.65rem);line-height:1.45;overflow-wrap:break-word}.answer h3{margin:0 0 6px;color:var(--green);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}.rules{margin-top:14px;color:var(--muted);font-size:.88rem}.rules summary{cursor:pointer;color:var(--ink);font-weight:650;padding:6px 0}.rules p{margin:8px 0}.notice{color:var(--accent);font-weight:700;margin:12px 0}.muted{color:var(--muted)}[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.actions button{flex:1 1 180px;min-height:52px;font-size:1rem}.actions:empty{display:none}.actions button[hidden]{display:none!important}.actions:has(>button[hidden]:only-child){display:none}.question-open .top{margin-bottom:8px}.question-open .eyebrow,.question-open .top .sub{display:none}.question-open .top h1{font-size:1.35rem}.question-open .team{padding:5px 10px}.question-open .team .score{font-size:1.45rem}.question-open .team small{font-size:.73rem}.question-open .team input{padding:0}.question-open .teams{margin-bottom:10px}.question-open #restart{display:none}.question-open .qtext:focus{outline:none}.startup{border:1px solid var(--accent);border-radius:10px;padding:14px;color:var(--ink);margin:12px 0}.text-large{font-size:21px}
+@media (min-width:850px) and (orientation:landscape){.qbody.has-visual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:22px}.qbody.has-visual .visual{margin:0;width:100%}.qbody.has-visual .qtext{font-size:clamp(1.35rem,2.7vw,2rem)}}
+@media(min-width:700px) and (max-height:850px) and (orientation:landscape){main{padding:10px 16px 18px}.top{margin-bottom:8px}.top h1{font-size:clamp(26px,3vw,42px)}.teams{margin-bottom:8px}.team{padding:5px 10px;gap:1px 6px}.category{grid-template-rows:56px repeat(5,clamp(48px,8.4vh,74px));gap:7px}.grid{gap:7px}.tile{min-height:48px}.status{margin:6px 0}.rules{margin-top:8px}.panel{padding:16px 20px}.qbody{margin:14px 0}.qtop{padding-bottom:8px}.question-open .top{margin-bottom:6px}}
+@media(max-width:699px){main{padding:12px}.top h1{font-size:30px}.teams{gap:6px}.team{padding:7px;grid-template-columns:1fr;gap:1px}.team .score{font-size:1.5rem}.team small{font-size:.7rem}.team input{font-size:1rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{grid-template-rows:62px repeat(5,48px);gap:5px}.catname{font-size:1rem}.tile{min-height:48px;font-size:1.5rem}.panel{padding:16px}.qtop{align-items:flex-start}.qtext{font-size:1.48rem}.qtext.with-visual{font-size:1.35rem}.actions button{flex:1 1 100%}.question-open .team small{font-size:.65rem}.question-open .team{padding:5px 7px}.question-open .top h1{font-size:1.25rem}.question-open .tools button{font-size:.8rem;padding:8px}.question-open .team input{font-size:.9rem}.question-open .team .score{font-size:1.2rem}}
+@media(hover:hover) and (pointer:fine){button:hover:not(:disabled){filter:brightness(1.12)}}
+.grade-menu{margin:18px 0}.grade-menu h2{font-size:clamp(24px,3vw,40px);margin-bottom:5px}.grade-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.grade-card{text-align:left;padding:20px;min-height:120px;display:grid;gap:6px;align-content:center}.grade-card strong{font-size:clamp(24px,4vw,48px);color:var(--accent)}.grade-card span{font-size:clamp(14px,1.8vw,20px);color:var(--muted);font-weight:500}.grade-card small{font-size:.78rem;color:var(--green)}@media(max-width:480px){.grade-cards{grid-template-columns:1fr}.grade-card{min-height:85px;padding:12px}}[hidden]{display:none!important}
+
+.visual-panel{min-width:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:8px}.visual-panel:has(#visual[hidden]){display:none}.visual-panel button{font-size:.84rem;min-height:44px;align-self:flex-end}.visual-panel .visual{margin:0 auto;width:100%;padding:12px;max-width:680px}.visual svg{max-height:none;overflow:visible}.math-table{border-collapse:collapse;width:100%;table-layout:auto;font-size:clamp(16px,2.1vw,25px);line-height:1.3;color:#17344e;font-variant-numeric:tabular-nums}.math-table caption{font-weight:750;margin:0 0 10px;font-size:.95em}.math-table th,.math-table td{border:1.5px solid #71869b;padding:10px 8px;text-align:center;overflow-wrap:normal;hyphens:auto}.math-table th{background:#dce9f4;font-weight:700}.math-table td{background:#fff;font-weight:600}.math-table td:empty{height:2em}.qbody.visual-expanded{display:flex!important;flex-direction:column;align-items:stretch;gap:16px}.qbody.visual-expanded .visual{max-width:1000px}.qbody.visual-expanded .math-table{font-size:clamp(18px,2.8vw,32px)}.qbody.visual-expanded .qtext{font-size:clamp(1.45rem,2.8vw,2rem)}.qbody.has-visual{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.qbody .visual-panel:has(#visual[hidden]){display:none}@media(max-width:699px){.math-table th,.math-table td{padding:7px 4px;font-size:.88em}.visual-panel .visual{padding:8px}}
+ .catname{overflow-wrap:anywhere}.math-table td,.math-table th{overflow-wrap:anywhere}.grade-card{border-left:5px solid #65dcc6}.grade-card small{color:#8ce5cd}.grade-card:hover{background:#284e71}.grade-card span{line-height:1.35}.visual svg{max-height:40vh}.math-table{table-layout:fixed}.math-table tr:first-child:last-child td{font-size:1.12em} @media(min-width:700px){.catname{font-size:clamp(15px,1.52vw,24px)}} .prep{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;max-width:1340px;margin:auto}
+.prep>*{min-width:0}.prep h2,dialog h2{margin:2px 0 6px;font-size:1.38rem}
+.row,#picked,.options{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:12px 0}
+.spread{justify-content:space-between}
+.prep button,dialog button{font-size:.88rem;padding:8px 12px;min-height:42px}
+#templates button,#numbers button,#quick button{flex:1}
+#picked button{background:#a1e9db;color:#0a3442;border:0;text-align:left}
+#picked{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:20px}
+#numbers button[aria-pressed=true],#templates button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+.options button[aria-pressed=true]{background:#104747;color:#acf8e7;border-color:#76d6c6}
+.options{margin:6px 0 15px}.options button{min-height:40px;padding:7px 10px;text-align:left}
+#pool b{font-size:.83rem;color:#bcd3ec}#count,#after{color:var(--green)}
+.prep input,dialog input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;color:white;background:#0d1d39;margin:4px 0 10px}
+.prep label,dialog label{font-size:.87rem;font-weight:600;display:block;margin-top:12px}
+#create{width:100%;margin:8px 0 12px;font-size:1rem;min-height:50px}
+#saved article{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+#saved .row button:first-child{background:#16594f}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:15px;width:min(460px,95vw);padding:22px}
+dialog::backdrop{background:#030b1bcc}#amount{font-size:1.6rem;font-weight:bold}#after{margin:12px 0}
+dialog .actions button{flex:1 1 115px}
+.team button.score{padding:0 6px;min-height:40px;line-height:1.2;border:1px solid #6784aa;overflow-wrap:anywhere;max-width:100%}
+.team button.score:after{content:" ✎";font-size:.85rem;color:var(--muted)}
+.team{grid-template-columns:minmax(0,1fr) minmax(42px,auto)}
+.grid{grid-template-columns:repeat(var(--cols),minmax(0,1fr));max-width:calc(var(--cols)*440px);margin:auto}
+.teams{grid-template-columns:repeat(var(--teams),minmax(0,1fr))}
+@media(max-width:980px){.prep{grid-template-columns:1fr}.teams{grid-template-columns:repeat(var(--mid),minmax(0,1fr))}}
+@media(max-width:699px){.teams,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.single{grid-template-columns:1fr}.team{grid-template-columns:1fr}.team button.score{width:100%}.prep .panel{padding:14px}#numbers button{padding:6px}.category{grid-template-rows:minmax(66px,auto) repeat(5,48px)}}
+</style></head><body><main>
+<header class="top"><div><p class="eyebrow" id="gradeTitle">Chemiequiz · Klassenauswahl</p><h1>Der Große Preis · Chemie</h1><p class="sub">Eigene Themenauswahl · 2 bis 6 Teams</p></div><div class="tools"><button id="chooseGrade" type="button" hidden>Spiele</button><button id="textSize" type="button" aria-pressed="false">A+ Schrift</button><button id="fullscreen" type="button">Vollbild</button><button id="restart" type="button">Runde zurücksetzen</button></div></header>
+<p id="startup" class="startup">Das Quiz benötigt JavaScript. Falls diese Meldung stehen bleibt, öffne die HTML-Datei im Browser (nicht die Dateivorschau).</p><section id="gradeMenu" hidden>
+<div class="prep">
+<div class="panel">
+<p class="eyebrow">01 · Themen</p>
+<h2>Kategorien auswählen</h2>
+<p class="sub">Wähle eine Vorlage oder mische bis zu fünf Kategorien aus allen Jahrgängen.</p>
+<div id="templates" class="row"></div>
+<div class="row spread"><strong id="count" aria-live="polite"></strong><button id="empty">Auswahl leeren</button></div>
+<div id="picked"></div>
+<div class="row spread"><b>Fragenpool</b><span class="sub">Tippe eine Kategorie zum Ändern an.</span></div>
+<div id="pool"></div>
+</div>
+<div>
+<div class="panel">
+<p class="eyebrow">02 · Organisation</p>
+<h2>Teams einteilen</h2>
+<div id="numbers" class="row"></div>
+<label for="size">Personen in der Klasse <small>(optional)</small></label>
+<input id="size" type="number" min="2" max="999" placeholder="z. B. 27">
+<p id="division" class="sub" aria-live="polite"></p>
+<label for="titleInput">Spielname</label>
+<input id="titleInput" maxlength="48" placeholder="z. B. 9b · Wiederholung">
+<button class="primary" id="create">Neues Spiel starten</button>
+<p class="sub" id="storage">Spielstände bleiben in diesem Browser gespeichert. Teamnamen kannst du auf dem Spielfeld ändern.</p>
+</div>
+<div class="panel" style="margin-top:14px"><h2>Meine Spiele</h2><p class="sub">Fortsetzen oder mit derselben Auswahl neu spielen.</p><div id="saved"></div></div>
+</div></div></section>
+<dialog id="edit" aria-labelledby="modalName"><form id="scoreForm">
+<p id="mode" class="eyebrow"></p><h2 id="modalName"></h2>
+<p id="previous"></p><label for="amount" id="amountLabel"></label>
+<input id="amount" type="number" step="1" required>
+<div id="quick" class="row"></div><p id="after" aria-live="polite"></p>
+<div class="actions"><button type="button" id="cancel">Abbrechen</button><button class="primary" id="apply">Übernehmen</button></div></form></dialog>
+<section class="teams" id="teams" hidden aria-label="Punktestände"></section>
+<section id="board" hidden><div class="status"><p id="turn" aria-live="polite"></p><p class="sub" id="progress"></p></div><div class="grid" id="grid" aria-label="Spielfeld"></div><p id="end" class="notice" hidden aria-live="polite"></p><details class="rules"><summary>Spielregeln</summary><p>Das markierte Team wählt ein Feld. Alle Teams dürfen überlegen, das aktive Team antwortet zuerst. Bei einer falschen Antwort oder Zeitablauf kann die Lehrkraft die Frage an das nächste Team weitergeben. Jede Gruppe erhält höchstens einen Versuch pro Frage. Danach wird aufgelöst. Die reguläre Auswahlreihenfolge bleibt erhalten, auch wenn ein anderes Team die Punkte holt. Die Denkzeit wird von der Lehrkraft gestartet und kann verlängert werden. Gleichwertige Begründungen gelten.</p><p>Teamnamen lassen sich oben ändern. Tippe auf eine Punktzahl, um den Gesamtstand zu ändern oder Strafpunkte abzuziehen. „Teilpunkte“ wertet die Antwort und löst die Frage auf. Beim Bearbeiten pausiert die Uhr. Über „Spiele“ kannst du die Auswahl als Vorlage für eine neue Runde verwenden.</p></details></section>
+<section id="question" class="panel" hidden aria-label="Aktuelle Frage"><div class="qtop"><div><p id="qcat" class="badge"></p><p id="attempt" class="muted"></p></div><div><div class="clock" id="clock" aria-live="off">00:00</div><div class="clock-controls" id="timerControls"><button id="startTimer" type="button">Start</button><button id="resetTimer" type="button">Reset</button><button id="extra" type="button">+30 s</button></div></div></div><div id="qbody" class="qbody"><h2 class="qtext" id="qtext" tabindex="-1"></h2><div id="visualPanel" class="visual-panel"><button id="enlargeVisual" type="button" aria-pressed="false" hidden>Darstellung vergrößern</button><div id="visual" class="visual" hidden></div></div></div><div id="answer" class="answer" hidden><h3>Lösung</h3><div id="answerText"></div></div><p id="result" class="notice" aria-live="polite" hidden></p><div class="actions" id="attemptActions"><button id="correct" class="good" type="button">Richtig · Punkte vergeben</button><button id="partial">Teilpunkte</button><button id="pass" type="button">Falsch · weitergeben</button><button id="reveal" class="danger" type="button">Ohne Punkte auflösen</button></div><div class="actions"><button id="back" class="primary" type="button" hidden>Zurück zum Spielfeld</button></div></section>
+</main><script>
+// FRAGENPOOL: Die Fragen und Lösungen können direkt hier bearbeitet werden.
+const questionSets = {
+ "9": [
+  {
+   "name": "Stoffe im Labor",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welche Aussage ist eine Beobachtung? Welche ist eine Deutung?",
+     "answer": "A beschreibt sichtbare Blasen. B deutet sie als Sauerstoff. Für die Stoffbestimmung fehlt ein Nachweis.",
+     "skill": "K",
+     "visual": "8"
+    },
+    {
+     "points": 40,
+     "question": "Zwei weiße Pulver sehen gleich aus. Nennt zwei messbare Eigenschaften, die beim Unterscheiden helfen.",
+     "answer": "Zum Beispiel Löslichkeit in Wasser bei gleicher Temperatur und Schmelztemperatur, sofern die Stoffe vor dem Schmelzen stabil sind.",
+     "skill": "E",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Bestimmt die Dichte des Metallstücks. Welcher Stoff passt zur Messung?",
+     "answer": "54 g : 20 cm³ = 2,7 g/cm³. Der Wert passt zu Aluminium.",
+     "skill": "S",
+     "visual": "9"
+    },
+    {
+     "points": 80,
+     "question": "Mia vermutet, dass sich Zucker in warmem Wasser schneller löst. Was muss sie am Vergleich ändern? Begründet.",
+     "answer": "In beiden Gläsern dieselbe Zuckermasse und Korngröße verwenden und gleich rühren. Sonst kann auch die Zuckermenge die Lösezeit beeinflussen.",
+     "skill": "E",
+     "visual": "10"
+    },
+    {
+     "points": 100,
+     "question": "Für einen Topf braucht ihr einen Boden und einen Griff. Wählt jeweils einen geeigneten Werkstoff. Erklärt auch, warum Kunststoff trotz seiner geringen Wärmeleitung hier ausscheidet.",
+     "answer": "Aluminium leitet die Wärme gut zum Essen. Holz leitet wenig Wärme zur Hand und verträgt hier 90 °C. Der Kunststoff kann am Griff bereits erweichen.",
+     "skill": "B",
+     "visual": "11"
+    }
+   ]
+  },
+  {
+   "name": "Teilchenmodell",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welches Bild zeigt ein Gas? Nennt ein Merkmal.",
+     "answer": "B. Die Teilchen haben im Vergleich zu ihrer Größe große Abstände.",
+     "skill": "S",
+     "visual": "@gas"
+    },
+    {
+     "points": 40,
+     "question": "Wie heißen die beiden Übergänge in Pfeilrichtung?",
+     "answer": "1 ist Schmelzen, 2 ist Verdampfen.",
+     "skill": "K",
+     "visual": "12"
+    },
+    {
+     "points": 60,
+     "question": "Ein Duft breitet sich auch in ruhender Luft aus. Erklärt das mit dem Teilchenmodell.",
+     "answer": "Duftteilchen bewegen sich ungeordnet und stoßen mit Luftteilchen zusammen. So verteilen sie sich durch Diffusion im Raum.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Eine verschlossene Spritze enthält Luft. Der Kolben wird hineingedrückt. Welches Modell passt? Begründet mit zwei Merkmalen.",
+     "answer": "A. Die Teilchenzahl bleibt gleich und die Abstände werden kleiner. Die Teilchen selbst schrumpfen nicht.",
+     "skill": "E",
+     "visual": "@piston"
+    },
+    {
+     "points": 100,
+     "question": "„Außen am kalten, dichten Glas sind Tropfen. Das Wasser ist durch die Glaswand gewandert.“ Korrigiert die Erklärung auf Stoff- und Teilchenebene.",
+     "answer": "Wasserdampf aus der Raumluft kondensiert am kalten Glas. Wassermoleküle geben dort Energie ab und lagern sich dichter zu flüssigem Wasser zusammen.",
+     "skill": "K",
+     "visual": ""
+    }
+   ]
+  },
+  {
+   "name": "Gemische trennen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welches Gerät hält beim Filtrieren von Sandwasser den Sand zurück?",
+     "answer": "Das Filterpapier. Die Sandkörner sind größer als seine Poren.",
+     "skill": "S",
+     "visual": "@filter"
+    },
+    {
+     "points": 40,
+     "question": "Ordnet die Gemische den Begriffen homogen und heterogen zu.",
+     "answer": "Die klare Salzlösung ist homogen. Öl und Wasser bilden zwei Phasen, das Gemisch ist heterogen.",
+     "skill": "S",
+     "visual": "13"
+    },
+    {
+     "points": 60,
+     "question": "Warum bleibt nach dem Filtrieren von Salzwasser kein Salz im Filter zurück?",
+     "answer": "Die gelösten Salzteilchen sind so klein, dass sie mit dem Wasser durch die Poren gelangen.",
+     "skill": "E",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Ihr sollt Sand und Salz getrennt zurückgewinnen. Beschreibt die Schritte und nennt die jeweils genutzte Eigenschaft.",
+     "answer": "Wasser zugeben, nur Salz löst sich gut. Filtrieren, die groben Sandkörner bleiben zurück. Sand trocknen und Wasser aus dem Filtrat verdunsten lassen. Das Salz ist kaum flüchtig.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 100,
+     "question": "Auf einer Insel soll aus Meerwasser salzarmes Wasser gewonnen werden. Bewertet die Vorschläge und ergänzt den passenden Aufbau um einen entscheidenden Schritt.",
+     "answer": "B eignet sich, wenn der Dampf abgekühlt und als flüssiges Wasser aufgefangen wird. Das Salz bleibt zurück. Bei A passieren gelöste Salzteilchen den Filter.",
+     "skill": "B",
+     "visual": "14"
+    }
+   ]
+  },
+  {
+   "name": "Reaktionen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Bei welchem Vorgang entsteht ein neuer Stoff? Nennt ihn.",
+     "answer": "Beim Rosten entsteht Rost. Geschmolzenes Eis ist weiterhin Wasser.",
+     "skill": "S",
+     "visual": "15"
+    },
+    {
+     "points": 40,
+     "question": "Formuliert das Reaktionsschema in Worten. Magnesium reagiert mit Sauerstoff zu Magnesiumoxid.",
+     "answer": "Magnesium + Sauerstoff → Magnesiumoxid. Links stehen die Ausgangsstoffe, rechts das Produkt.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Die Temperatur der Mischung steigt ohne äußere Heizung. Ordnet den Vorgang energetisch ein und begründet.",
+     "answer": "Der Vorgang ist exotherm. Die frei werdende Energie erwärmt die Mischung und das Gefäß.",
+     "skill": "E",
+     "visual": "16"
+    },
+    {
+     "points": 80,
+     "question": "Eisenwolle reagiert an der Luft vollständig zu Eisenoxid. Erklärt die Massenzunahme und berechnet die Masse des aufgenommenen Stoffes.",
+     "answer": "Sauerstoff aus der Luft wird gebunden. 8,0 g − 5,6 g = 2,4 g Sauerstoff sind hinzugekommen.",
+     "skill": "S",
+     "visual": "17"
+    },
+    {
+     "points": 100,
+     "question": "Bei einer Reaktion entsteht ein Gas. Erklärt die Messwerte und sagt voraus, was die Waage nach dem Öffnen von B anzeigt, wenn Gas entweicht.",
+     "answer": "Bei A entweicht Gas, bei B bleibt es im gewogenen System. Nach dem Öffnen sinkt die Anzeige bei B unter 150 g. Die Masse aller Stoffe einschließlich des entwichenen Gases bleibt erhalten.",
+     "skill": "E",
+     "visual": "18"
+    }
+   ]
+  },
+  {
+   "name": "Atome & Salze",
+   "items": [
+    {
+     "points": 20,
+     "question": "Nennt die drei Bausteine eines Atoms und ihre Ladungen.",
+     "answer": "Proton positiv, Neutron neutral, Elektron negativ.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Bestimmt die Anzahl der Neutronen und Elektronen im neutralen Atom.",
+     "answer": "23 − 11 = 12 Neutronen. Ein neutrales Atom mit 11 Protonen hat 11 Elektronen.",
+     "skill": "S",
+     "visual": "19"
+    },
+    {
+     "points": 60,
+     "question": "Ein Natriumatom gibt ein Elektron ab. Erklärt, warum die Ladung positiv wird, obwohl kein Proton hinzukommt.",
+     "answer": "11 Protonen stehen nur noch 10 Elektronen gegenüber. Es entsteht ein einfach positiv geladenes Natriumion Na⁺.",
+     "skill": "K",
+     "visual": "20"
+    },
+    {
+     "points": 80,
+     "question": "Leitet aus den Ionen die Verhältnisformel von Magnesiumchlorid ab. Begründet das Zahlenverhältnis.",
+     "answer": "MgCl₂. Zwei Chloridionen gleichen die Ladung eines Magnesiumions aus. (+2) + 2 · (−1) = 0.",
+     "skill": "S",
+     "visual": "21"
+    },
+    {
+     "points": 100,
+     "question": "„Beim Schmelzen von Kochsalz entstehen erst die Ionen.“ Prüft diese Aussage mithilfe des Gittermodells und erklärt die Messungen.",
+     "answer": "Schon der Kristall enthält Ionen. Sie sind an Gitterplätze gebunden. In der Schmelze können die Ionen wandern und Ladung transportieren.",
+     "skill": "E",
+     "visual": "22"
+    }
+   ]
+  }
+ ],
+ "10": [
+  {
+   "name": "Metalle",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welches Merkmal von Metallen nutzt man im Inneren eines Stromkabels?",
+     "answer": "Die gute elektrische Leitfähigkeit, etwa von Kupfer.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Beschreibt das Modell einer Metallbindung. Wofür stehen die Pluszeichen und die kleinen Punkte?",
+     "answer": "Positive Atomrümpfe und delokalisierte Elektronen. Die elektrostatische Anziehung zwischen ihnen hält das Metall zusammen.",
+     "skill": "K",
+     "visual": "@metal"
+    },
+    {
+     "points": 60,
+     "question": "Warum leitet ein Kupferdraht schon im festen Zustand Strom, ein Kochsalzkristall aber nicht?",
+     "answer": "In Kupfer können sich Elektronen gerichtet bewegen. Im Salzkristall sind die Ionen ortsgebunden, frei bewegliche Ladungsträger fehlen.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Welche Teilchen geben Elektronen ab, welche nehmen sie auf? Formuliert beide Teilgleichungen.",
+     "answer": "Fe → Fe²⁺ + 2 e⁻ ist die Oxidation. Cu²⁺ + 2 e⁻ → Cu ist die Reduktion. Chloridionen bleiben unverändert.",
+     "skill": "E",
+     "visual": "23"
+    },
+    {
+     "points": 100,
+     "question": "Ein Stahlblech bekommt Kratzer bis zum Eisen. Empfehlt anhand der Daten Zink oder Kupfer als Überzug für dauerhaft feuchte Bedingungen. Begründet.",
+     "answer": "Zink gibt leichter Elektronen ab als Eisen und wird bevorzugt oxidiert. Bei Kontakt mit Kupfer ist Eisen der unedlere Partner und seine Korrosion kann sich beschleunigen.",
+     "skill": "B",
+     "visual": "24"
+    }
+   ]
+  },
+  {
+   "name": "Moleküle",
+   "items": [
+    {
+     "points": 20,
+     "question": "Wofür steht der Strich zwischen den beiden H-Atomen?",
+     "answer": "Für ein gemeinsames Elektronenpaar, also eine kovalente Einfachbindung.",
+     "skill": "S",
+     "visual": "25"
+    },
+    {
+     "points": 40,
+     "question": "Wie viele bindende und freie Elektronenpaare besitzt das Sauerstoffatom in Wasser? Ergänzt das Modell mündlich.",
+     "answer": "Zwei bindende Elektronenpaare zu den H-Atomen und zwei freie Elektronenpaare am O-Atom.",
+     "skill": "K",
+     "visual": "26"
+    },
+    {
+     "points": 60,
+     "question": "Ordnet die Teilladungen zu und erklärt eure Entscheidung.",
+     "answer": "H trägt δ⁺ und Cl trägt δ⁻. Chlor zieht das gemeinsame Elektronenpaar stärker an.",
+     "skill": "S",
+     "visual": "27"
+    },
+    {
+     "points": 80,
+     "question": "Beide Moleküle haben polare Bindungen. Welches besitzt einen permanenten Dipol? Erklärt mithilfe der Form.",
+     "answer": "Nur H₂O. Durch die gewinkelte Form heben sich die Bindungsdipole nicht auf. Bei linearem CO₂ sind sie gleich groß und entgegengesetzt.",
+     "skill": "E",
+     "visual": "@dipole"
+    },
+    {
+     "points": 100,
+     "question": "„Wasser kocht erst bei 100 °C, weil starke O–H-Bindungen aufbrechen.“ Korrigiert die Aussage und erklärt den Unterschied zu H₂S.",
+     "answer": "Beim Sieden bleiben die Moleküle erhalten. Zwischen Wassermolekülen wirken starke Wasserstoffbrücken, bei H₂S fehlen vergleichbar starke Brücken. Wasser zu verdampfen erfordert daher mehr Energie pro Mol.",
+     "skill": "K",
+     "visual": "28"
+    }
+   ]
+  },
+  {
+   "name": "Säuren & Basen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Ordnet die drei Lösungen bei 25 °C als sauer, neutral oder alkalisch ein.",
+     "answer": "A ist sauer, B neutral, C alkalisch.",
+     "skill": "S",
+     "visual": "29"
+    },
+    {
+     "points": 40,
+     "question": "Bestimmt bei den Ausgangsstoffen die Brønsted-Säure und die Brønsted-Base.",
+     "answer": "HCl gibt ein Proton ab und ist die Säure. H₂O nimmt es auf und ist die Base.",
+     "skill": "S",
+     "visual": "30"
+    },
+    {
+     "points": 60,
+     "question": "Erklärt, warum eine Ammoniaklösung alkalisch ist, obwohl die Formel NH₃ kein OH enthält.",
+     "answer": "NH₃ nimmt von Wasser ein Proton auf. Dabei entstehen NH₄⁺ und OH⁻. Die Hydroxidionen bewirken die alkalische Reaktion.",
+     "skill": "K",
+     "visual": "31"
+    },
+    {
+     "points": 80,
+     "question": "In welcher Probe ist die Oxoniumionenkonzentration größer? Ermittelt den Faktor für verdünnte Lösungen.",
+     "answer": "In A. Eine pH-Stufe entspricht ungefähr dem Faktor 10. Bei zwei Stufen beträgt der Faktor 100.",
+     "skill": "E",
+     "visual": "32"
+    },
+    {
+     "points": 100,
+     "question": "„Gleiche Volumina Salzsäure und Natronlauge ergeben immer pH 7.“ Beurteilt die Aussage anhand des Beispiels.",
+     "answer": "Falsch. Bei gleichem Volumen enthält die Salzsäure doppelt so viele H₃O⁺-Ionen wie die Lauge OH⁻-Ionen. Nach H₃O⁺ + OH⁻ → 2 H₂O bleibt die Lösung sauer.",
+     "skill": "B",
+     "visual": "33"
+    }
+   ]
+  },
+  {
+   "name": "Wasser & Ionen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Benennt die Ionen, die in einer Kochsalzlösung vorliegen. Betrachtet nur das gelöste Salz.",
+     "answer": "Natriumionen Na⁺ und Chloridionen Cl⁻.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Welche Seite eines Wassermoleküls zeigt zu einem Na⁺-Ion? Begründet.",
+     "answer": "Die teilweise negativ geladene Sauerstoffseite wird vom positiven Ion angezogen.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Zwei klare Lösungen enthalten entweder Zucker oder Kochsalz in ähnlicher Konzentration. Ordnet sie begründet zu.",
+     "answer": "A ist die Salzlösung mit beweglichen Ionen. In B liegen weitgehend ungeladene Zuckermoleküle vor.",
+     "skill": "E",
+     "visual": "34"
+    },
+    {
+     "points": 80,
+     "question": "Bestimmt die Formel des Salzes und gebt an, welche Ionen aus einer Formeleinheit in Wasser frei beweglich werden.",
+     "answer": "CaCl₂. Ein Ca²⁺ und zwei Cl⁻ ergeben zusammen die Ladung null. Beide Ionensorten sind in Lösung hydratisiert.",
+     "skill": "S",
+     "visual": "35"
+    },
+    {
+     "points": 100,
+     "question": "Ein Wasserfilter soll gelöste Ionen entfernen. Bewertet die Werbung anhand der Messwerte und nennt eine Grenze des Tests.",
+     "answer": "Die Leitfähigkeit sinkt kaum. Das spricht gegen eine weitgehende Entfernung der Ionen. Die Messung verrät weder die einzelnen Ionensorten noch, ob das Wasser trinkbar ist.",
+     "skill": "B",
+     "visual": "36"
+    }
+   ]
+  },
+  {
+   "name": "Organik im Alltag",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welche der Formeln gehört zu einem Kohlenwasserstoff? Begründet.",
+     "answer": "C₃H₈, denn es enthält ausschließlich Kohlenstoff und Wasserstoff.",
+     "skill": "S",
+     "visual": "37"
+    },
+    {
+     "points": 40,
+     "question": "Benennt die ersten drei Alkane in der Reihenfolge der Formeln.",
+     "answer": "Methan, Ethan, Propan.",
+     "skill": "K",
+     "visual": "38"
+    },
+    {
+     "points": 60,
+     "question": "Leitet die Summenformel des nächsten unverzweigten Alkans ab. Was ändert sich jeweils?",
+     "answer": "Es folgt C₄H₁₀, Butan. Jedes nächste Glied unterscheidet sich um CH₂.",
+     "skill": "S",
+     "visual": "39"
+    },
+    {
+     "points": 80,
+     "question": "Leitet einen Trend ab und sagt voraus, ob n-Pentan bei 20 °C und Normaldruck flüssig oder gasförmig ist. Sein Schmelzpunkt liegt unter −100 °C.",
+     "answer": "Die Siedetemperatur steigt. Der Trend lässt für n-Pentan einen Siedepunkt oberhalb von 20 °C erwarten, also eine Flüssigkeit. Tatsächlich sind es etwa 36 °C.",
+     "skill": "E",
+     "visual": "40"
+    },
+    {
+     "points": 100,
+     "question": "Eine Werbung nennt die vollständige Verbrennung von fossilem Methan „klimaneutral, weil kein Ruß entsteht“. Formuliert die ausgeglichene Reaktionsgleichung und bewertet die Aussage.",
+     "answer": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Auch ohne Ruß gelangt fossiler Kohlenstoff als CO₂ in die Atmosphäre und verstärkt den Treibhauseffekt.",
+     "skill": "B",
+     "visual": ""
+    }
+   ]
+  }
+ ],
+ "11": [
+  {
+   "name": "Stoffklassen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Benennen Sie die funktionelle Gruppe und die Stoffklasse.",
+     "answer": "Die Hydroxygruppe −OH ist hier an ein gesättigtes C-Atom gebunden. Der Stoff ist ein Alkohol, Ethanol.",
+     "skill": "S",
+     "visual": "41"
+    },
+    {
+     "points": 40,
+     "question": "Benennen Sie beide Stoffe und beschreiben Sie den Unterschied in der Lage der Carbonylgruppe.",
+     "answer": "A ist Propanal mit endständiger Carbonylgruppe und H am Carbonyl-C. B ist Propanon mit der Carbonylgruppe zwischen zwei C-Atomen.",
+     "skill": "K",
+     "visual": "42"
+    },
+    {
+     "points": 60,
+     "question": "Geben Sie zwei verschiedene Alkohole mit dieser Summenformel als Halbstrukturformeln an.",
+     "answer": "CH₃–CH₂–CH₂–OH und CH₃–CH(OH)–CH₃. Die Hydroxygruppe sitzt an C-1 bzw. C-2.",
+     "skill": "S",
+     "visual": "43"
+    },
+    {
+     "points": 80,
+     "question": "Eine Probe hat die Summenformel C₂H₄O₂ und reagiert in Wasser deutlich sauer. Welche Struktur passt besser? Begründen Sie.",
+     "answer": "A ist Ethansäure. Ihre Carboxygruppe kann ein Proton an Wasser abgeben. B ist ein Ester ohne diese Gruppe.",
+     "skill": "E",
+     "visual": "44"
+    },
+    {
+     "points": 100,
+     "question": "„An der Summenformel C₂H₆O erkenne ich eindeutig Ethanol.“ Widerlegen Sie die Behauptung mit einer Struktur und einer überprüfbaren Stoffeigenschaft.",
+     "answer": "CH₃–O–CH₃ ist Dimethylether. Er besitzt keine OH-Gruppe und bildet untereinander keine Wasserstoffbrücken. Sein Siedepunkt liegt deutlich unter dem von Ethanol.",
+     "skill": "K",
+     "visual": ""
+    }
+   ]
+  },
+  {
+   "name": "Struktur & Wirkung",
+   "items": [
+    {
+     "points": 20,
+     "question": "Nennen Sie zwei Arten von Wechselwirkungen zwischen Ethanolmolekülen.",
+     "answer": "Zum Beispiel London-Kräfte und Wasserstoffbrücken. Auch Dipol-Dipol-Wechselwirkungen gelten.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Welche der beiden Flüssigkeiten mischt sich besser mit Wasser? Begründen Sie mit der Struktur.",
+     "answer": "Ethanol. Seine OH-Gruppe bildet Wasserstoffbrücken zu Wasser. Hexan ist unpolar.",
+     "skill": "S",
+     "visual": "45"
+    },
+    {
+     "points": 60,
+     "question": "Ordnen Sie nach steigender Siedetemperatur. Begründen Sie mit den zwischenmolekularen Kräften.",
+     "answer": "Propan < Propanal < Propan-1-ol. Zu London-Kräften kommen bei Propanal permanente Dipole und beim Alkohol zusätzlich Wasserstoffbrücken hinzu.",
+     "skill": "E",
+     "visual": "46"
+    },
+    {
+     "points": 80,
+     "question": "Erklären Sie den Trend trotz gleicher funktioneller Gruppe.",
+     "answer": "Die OH-Gruppe kann stets Wasserstoffbrücken bilden. Mit wachsender Kettenlänge nimmt der unpolare Anteil zu und die Mischbarkeit mit Wasser sinkt.",
+     "skill": "K",
+     "visual": "47"
+    },
+    {
+     "points": 100,
+     "question": "Für einen öligen Fleck auf Baumwolle stehen Wasser, Hexan und eine wässrige Tensidlösung bereit. Wählen Sie unter Berücksichtigung von Reinigungswirkung und Lösemittelverbrauch.",
+     "answer": "Die Tensidlösung ist ein sinnvoller Kompromiss. Unpolare Enden lagern sich ins Öl, hydrophile Köpfe zeigen zum Wasser. Öl lässt sich verteilen und abspülen, ohne Hexan als zusätzliches organisches Lösemittel einzusetzen.",
+     "skill": "B",
+     "visual": ""
+    }
+   ]
+  },
+  {
+   "name": "Reaktionswege",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welcher Stoff entsteht bei der ersten Oxidationsstufe von Ethanol zum Aldehyd?",
+     "answer": "Ethanal, CH₃–CHO.",
+     "skill": "S",
+     "visual": "48"
+    },
+    {
+     "points": 40,
+     "question": "Ergänzen Sie die Produkte der Veresterung in Worten.",
+     "answer": "Ethansäureethylester und Wasser. Auch Ethylacetat ist als Name richtig.",
+     "skill": "K",
+     "visual": "49"
+    },
+    {
+     "points": 60,
+     "question": "Ordnen Sie die Alkohole als primär oder sekundär ein und nennen Sie das jeweilige erste Oxidationsprodukt.",
+     "answer": "A ist primär und ergibt Propanal. B ist sekundär und ergibt Propanon.",
+     "skill": "S",
+     "visual": "50"
+    },
+    {
+     "points": 80,
+     "question": "Leiten Sie aus der Esterstruktur ab, aus welcher Carbonsäure und welchem Alkohol der Ester gebildet werden kann.",
+     "answer": "Propansäure CH₃CH₂COOH und Methanol CH₃OH. Der Teil mit dem Carbonyl-C stammt aus der Säure, die Methylgruppe am O aus dem Alkohol.",
+     "skill": "E",
+     "visual": "51"
+    },
+    {
+     "points": 100,
+     "question": "Ein Team behauptet, die Umwandlung von Ethanol in Ethanal sei keine Oxidation, weil kein O-Atom dazukommt. Widerlegen Sie dies mit Oxidationszahlen am veränderten C-Atom.",
+     "answer": "Die Oxidationszahl steigt von −I auf +I. Zwei C–H-Bindungen und eine C–O-Bindung ergeben −2 + 1. Im Aldehyd ergibt sich −1 + 2. Der Anstieg um zwei entspricht einer Oxidation.",
+     "skill": "K",
+     "visual": "52"
+    }
+   ]
+  },
+  {
+   "name": "Chemie & Leben",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welche zwei typischen funktionellen Gruppen erkennen Sie in der dargestellten Form von Glycin?",
+     "answer": "Aminogruppe −NH₂ und Carboxygruppe −COOH.",
+     "skill": "S",
+     "visual": "53"
+    },
+    {
+     "points": 40,
+     "question": "Aus welchen Bausteinen entsteht ein einfaches Fettmolekül? Wie viele Estergruppen besitzt es?",
+     "answer": "Aus einem Glycerinmolekül und drei Fettsäuremolekülen entsteht ein Triacylglycerin mit drei Estergruppen.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Welche Fettsäure ist ungesättigt? Begründen Sie anhand der Ausschnitte.",
+     "answer": "B enthält eine C=C-Doppelbindung in der Kohlenstoffkette. Die C=O-Bindung der Carboxygruppe zählt dafür nicht.",
+     "skill": "E",
+     "visual": "54"
+    },
+    {
+     "points": 80,
+     "question": "Erklären Sie, warum die cis-Verbindung trotz gleicher Kettenlänge deutlich früher schmilzt.",
+     "answer": "Die cis-Doppelbindung erzeugt einen Knick. Die Ketten packen weniger dicht, die Kontaktflächen sind kleiner und die Anziehung zwischen den Ketten ist insgesamt schwächer.",
+     "skill": "S",
+     "visual": "55"
+    },
+    {
+     "points": 100,
+     "question": "„Zuckerfrei bedeutet energiefrei.“ Prüfen Sie die Werbung. Berechnen Sie den Energiebeitrag des Fetts pro Riegel und nennen Sie eine Grenze der Rechnung.",
+     "answer": "8 g · 37 kJ/g = 296 kJ allein aus Fett. Die Aussage ist falsch. Für die gesamte Energie fehlen zum Beispiel Angaben zu Eiweiß und weiteren Kohlenhydraten.",
+     "skill": "B",
+     "visual": "56"
+    }
+   ]
+  },
+  {
+   "name": "Stoffmenge & Energie",
+   "items": [
+    {
+     "points": 20,
+     "question": "Wie heißt die Energiebarriere, die bei einer Reaktion überwunden werden muss?",
+     "answer": "Aktivierungsenergie.",
+     "skill": "S",
+     "visual": "@barrier"
+    },
+    {
+     "points": 40,
+     "question": "Berechnen Sie die Stoffmenge von 5,85 g Natriumchlorid.",
+     "answer": "n = m/M = 5,85 g : 58,5 g/mol = 0,100 mol.",
+     "skill": "S",
+     "visual": "57"
+    },
+    {
+     "points": 60,
+     "question": "Gleichen Sie die vollständige Verbrennung von Ethanol aus und lesen Sie den Sauerstoffbedarf für 2 mol Ethanol ab.",
+     "answer": "C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O. Für 2 mol Ethanol werden 6 mol Sauerstoff benötigt.",
+     "skill": "K",
+     "visual": "58"
+    },
+    {
+     "points": 80,
+     "question": "Berechnen Sie die Energie, die das Wasser aufnimmt. Nennen Sie einen Grund, warum die Energieabgabe des Brennstoffs größer sein kann.",
+     "answer": "Q = 200 · 4,2 · 15 J = 12 600 J = 12,6 kJ. Auch Gefäß und Umgebung nehmen Wärme auf.",
+     "skill": "E",
+     "visual": "59"
+    },
+    {
+     "points": 100,
+     "question": "„Ethanol liefert mehr Energie, weil 1370 größer als 890 ist.“ Bewerten Sie die Aussage für einen Tank, dessen Brennstoffmasse begrenzt ist.",
+     "answer": "Pro Mol trifft die Aussage zu. Pro Gramm liefert Ethanol etwa 29,8 kJ, Methan etwa 55,6 kJ. Bei gleicher Brennstoffmasse liefert Methan mehr Energie. Die Tankmasse bleibt hier außen vor.",
+     "skill": "B",
+     "visual": "60"
+    }
+   ]
+  }
+ ],
+ "12": [
+  {
+   "name": "Stoff & Teilchen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Was haben die beiden Chlorisotope gemeinsam und worin unterscheiden sie sich im Kern?",
+     "answer": "Je 17 Protonen. Chlor-35 hat 18, Chlor-37 hat 20 Neutronen.",
+     "skill": "S",
+     "visual": "61"
+    },
+    {
+     "points": 40,
+     "question": "„Beim Lösen in Benzin zerfallen Ethanolmoleküle in Atome.“ Beschreiben Sie stattdessen den Lösevorgang auf Teilchenebene.",
+     "answer": "Die Ethanolmoleküle bleiben intakt und verteilen sich zwischen den Kohlenwasserstoffmolekülen. Zwischenmolekulare Kontakte verändern sich.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Erklären Sie mit einer Rechnung, warum die mittlere Atommasse von Chlor ungefähr 35,5 u beträgt.",
+     "answer": "Mit gerundeten Isotopenmassen ergibt sich 0,75 · 35 u + 0,25 · 37 u = 35,5 u. Das ist ein gewichteter Mittelwert, keine Massenzahl eines einzelnen Atoms.",
+     "skill": "S",
+     "visual": "62"
+    },
+    {
+     "points": 80,
+     "question": "Zwei Lösungen enthalten die gleiche Stoffmenge Salz pro Liter. Vergleichen Sie die Konzentrationen aller gelösten Ionen zusammen bei vollständiger Dissoziation.",
+     "answer": "NaCl liefert je zwei Ionen pro Formeleinheit, zusammen 0,20 mol/l. CaCl₂ liefert drei, zusammen 0,30 mol/l. Das Verhältnis ist 2 zu 3.",
+     "skill": "E",
+     "visual": "63"
+    },
+    {
+     "points": 100,
+     "question": "Ein Schüler zeichnet Elektronen auf festen Kreisbahnen. Beurteilen Sie das Modell für die Darstellung von Schalen und für die Beschreibung des Aufenthalts eines Elektrons.",
+     "answer": "Für die Besetzung von Schalen ist die Skizze nützlich. Eine feste Bahn suggeriert einen eindeutigen Weg. Das Orbitalmodell beschreibt stattdessen eine räumliche Wahrscheinlichkeitsverteilung.",
+     "skill": "B",
+     "visual": ""
+    }
+   ]
+  },
+  {
+   "name": "Struktur & Eigenschaft",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welche Wechselwirkung zwischen benachbarten Amidgruppen trägt zur Stabilität von Polyamiden bei?",
+     "answer": "Wasserstoffbrücken zwischen N–H und dem Carbonyl-O benachbarter Gruppen.",
+     "skill": "S",
+     "visual": "64"
+    },
+    {
+     "points": 40,
+     "question": "Unterscheiden Sie die beiden Polymere anhand der Vernetzung. Welches Modell passt zu einem Thermoplasten?",
+     "answer": "A zeigt unvernetzte Ketten und passt zu einem Thermoplasten. B zeigt ein engmaschig kovalent vernetztes Polymer, typisch für einen Duroplasten.",
+     "skill": "K",
+     "visual": "@poly"
+    },
+    {
+     "points": 60,
+     "question": "Erklären Sie, warum ein Thermoplast beim Erwärmen formbar wird, ein Duroplast aber bei starker Erwärmung zerfällt, ohne zu schmelzen.",
+     "answer": "Im Thermoplasten können Ketten bei ausreichender Beweglichkeit aneinander vorbeigleiten. Im Duroplasten verhindern kovalente Vernetzungen das Fließen. Bei zu hoher Temperatur brechen Bindungen.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Welches Polymer lässt sich durch Hydrolyse der Hauptkette in kleinere Moleküle zerlegen? Begründen Sie mit der Bindungsart.",
+     "answer": "B enthält Esterbindungen in der Hauptkette, die hydrolytisch spaltbar sind. Das reine C–C-Rückgrat von A besitzt diese Angriffspunkte nicht.",
+     "skill": "E",
+     "visual": "65"
+    },
+    {
+     "points": 100,
+     "question": "Für eine Mehrwegbox ist Spülmaschinenfestigkeit bei 75 °C Pflicht. Bewerten Sie beide Materialien und nennen Sie eine weitere Information für eine Umweltbewertung.",
+     "answer": "Nur B erfüllt die Temperaturanforderung. Der höhere Recyclinganteil von A gleicht die fehlende Eignung nicht aus. Für eine Umweltbilanz fehlen etwa Nutzungszyklen oder Herstellungsenergie.",
+     "skill": "B",
+     "visual": "66"
+    }
+   ]
+  },
+  {
+   "name": "Donator & Akzeptor",
+   "items": [
+    {
+     "points": 20,
+     "question": "Bestimmen Sie bei der Hinreaktion den Protonendonator und den Protonenakzeptor.",
+     "answer": "Ethansäure gibt ein Proton ab, Wasser nimmt es auf.",
+     "skill": "S",
+     "visual": "67"
+    },
+    {
+     "points": 40,
+     "question": "Benennen Sie beide korrespondierenden Säure-Base-Paare und begründen Sie die Zuordnung.",
+     "answer": "NH₄⁺/NH₃ und H₂O/OH⁻. Die Partner eines Paares unterscheiden sich jeweils um ein Proton.",
+     "skill": "K",
+     "visual": "68"
+    },
+    {
+     "points": 60,
+     "question": "Berechnen Sie näherungsweise den pH-Wert der verdünnten Lösung und geben Sie die verwendete Beziehung an.",
+     "answer": "pH ≈ −lg(c(H₃O⁺)/(1 mol/l)) = −lg(10⁻³) = 3. Exakt gilt pH = −lg a(H₃O⁺).",
+     "skill": "S",
+     "visual": "69"
+    },
+    {
+     "points": 80,
+     "question": "Magnesium reagiert in Salzsäure unter Gasentwicklung. Identifizieren Sie das Gas und erklären Sie seine Bildung mit zwei Teilgleichungen.",
+     "answer": "Mg → Mg²⁺ + 2 e⁻. Zwei Oxoniumionen nehmen die Elektronen auf. 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Es entsteht Wasserstoff.",
+     "skill": "E",
+     "visual": ""
+    },
+    {
+     "points": 100,
+     "question": "„Bei gleicher Konzentration haben alle einprotonigen Säuren denselben pH-Wert.“ Beurteilen Sie die Aussage und schätzen Sie das Verhältnis der Oxoniumionenkonzentrationen ab.",
+     "answer": "HCl reagiert nahezu vollständig mit Wasser, Ethansäure nur teilweise. Bei HCl ist die Oxoniumionenkonzentration etwa 10^(1,4) ≈ 25-mal so groß. Die Ausgangskonzentration allein reicht nicht aus.",
+     "skill": "B",
+     "visual": "70"
+    }
+   ]
+  },
+  {
+   "name": "Gleichgewicht",
+   "items": [
+    {
+     "points": 20,
+     "question": "Nennen Sie eine umkehrbare Reaktion und kennzeichnen Sie die Umkehrbarkeit mit dem passenden Reaktionspfeil.",
+     "answer": "Zum Beispiel Ethansäure + Ethanol ⇌ Ethansäureethylester + Wasser.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Ab wann sprechen die Daten für ein Gleichgewicht? Müssen die Konzentrationen gleich sein?",
+     "answer": "Ab etwa 4 min bleiben beide Konzentrationen im Messbereich konstant. Sie müssen nicht gleich sein. Im dynamischen Gleichgewicht sind die Reaktionsgeschwindigkeiten gleich.",
+     "skill": "E",
+     "visual": "71"
+    },
+    {
+     "points": 60,
+     "question": "„Mit einem Katalysator erhalten wir im Gleichgewicht mehr Produkt.“ Prüfen Sie die Aussage bei unveränderter Temperatur.",
+     "answer": "Ein Katalysator beschleunigt Hin- und Rückreaktion. Das Gleichgewicht wird schneller erreicht, seine Lage und die Gleichgewichtskonstante bleiben gleich.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Das Gasgemisch wird bei konstanter Temperatur durch Verkleinern des Volumens komprimiert. Anschließend wird bei konstantem Druck gekühlt. Begründen Sie beide Verschiebungen.",
+     "answer": "Beides begünstigt NH₃. Bei Kompression wird die Seite mit weniger Gasteilchen begünstigt, rechts zwei statt links vier. Kühlen begünstigt die exotherme Hinreaktion.",
+     "skill": "S",
+     "visual": "72"
+    },
+    {
+     "points": 100,
+     "question": "Stellen Sie das Massenwirkungsgesetz auf. Berechnen Sie den Reaktionsquotienten Q und sagen Sie die Richtung der Nettoreaktion voraus.",
+     "answer": "Q = c(HI)²/(c(H₂) · c(I₂)) = 4. Im Gleichgewicht gilt Q = Kc. Da 4 < 16, entsteht netto HI, bis Q = 16 ist.",
+     "skill": "E",
+     "visual": "73"
+    }
+   ]
+  },
+  {
+   "name": "Energie",
+   "items": [
+    {
+     "points": 20,
+     "question": "Was bedeutet ein negatives ΔH für den Wärmeaustausch bei konstantem Druck und reiner Volumenarbeit?",
+     "answer": "Die Reaktion ist exotherm. Das System gibt Wärme an die Umgebung ab.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Lesen Sie die Aktivierungsenergie der Hinreaktion und die Reaktionsenthalpie ab.",
+     "answer": "Aktivierungsenergie im Diagramm 90 − 30 = 60 kJ/mol. ΔH = 10 − 30 = −20 kJ/mol.",
+     "skill": "E",
+     "visual": "@energy"
+    },
+    {
+     "points": 60,
+     "question": "Warum erhöht eine höhere Temperatur meist die Reaktionsgeschwindigkeit? Gehen Sie über „mehr Zusammenstöße“ hinaus.",
+     "answer": "Ein größerer Anteil der Teilchen hat genügend Energie, um die Aktivierungsbarriere zu überwinden. Dadurch steigt der Anteil erfolgreicher Zusammenstöße.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Berechnen Sie mit dem Satz von Hess die Reaktionsenthalpie für die Bildung von CO aus Kohlenstoff und Sauerstoff.",
+     "answer": "Die zweite Reaktion umkehren und addieren. C + ½ O₂ → CO hat ΔH = −394 + 283 = −111 kJ/mol.",
+     "skill": "S",
+     "visual": "74"
+    },
+    {
+     "points": 100,
+     "question": "„Eine exotherme Reaktion läuft bei jeder Temperatur freiwillig ab.“ Prüfen Sie das Beispiel bei 300 K und 500 K. Vernachlässigen Sie die Temperaturabhängigkeit von ΔH und ΔS.",
+     "answer": "ΔG = ΔH − TΔS. Mit ΔS = −0,100 kJ/(mol·K) folgt bei 300 K −10 kJ/mol und bei 500 K +10 kJ/mol. Nur bei 300 K ist die Hinreaktion hier thermodynamisch begünstigt. Über die Geschwindigkeit sagt das nichts aus.",
+     "skill": "B",
+     "visual": "75"
+    }
+   ]
+  }
+ ],
+ "9L": [
+  {
+   "name": "Stoffe im Labor",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welche Aussage ist eine Beobachtung? Welche ist eine Deutung?",
+     "answer": "A beschreibt sichtbare Blasen. B deutet sie als Sauerstoff. Für die Stoffbestimmung fehlt ein Nachweis.",
+     "skill": "K",
+     "visual": "8"
+    },
+    {
+     "points": 40,
+     "question": "Zwei weiße Pulver sehen gleich aus. Nennt zwei messbare Eigenschaften, die beim Unterscheiden helfen.",
+     "answer": "Zum Beispiel Löslichkeit in Wasser bei gleicher Temperatur und Schmelztemperatur, sofern die Stoffe vor dem Schmelzen stabil sind.",
+     "skill": "E",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Bestimmt die Dichte des Metallstücks. Welcher Stoff passt zur Messung?",
+     "answer": "54 g : 20 cm³ = 2,7 g/cm³. Der Wert passt zu Aluminium.",
+     "skill": "S",
+     "visual": "9"
+    },
+    {
+     "points": 80,
+     "question": "Mia vermutet, dass sich Zucker in warmem Wasser schneller löst. Was muss sie am Vergleich ändern? Begründet.",
+     "answer": "In beiden Gläsern dieselbe Zuckermasse und Korngröße verwenden und gleich rühren. Sonst kann auch die Zuckermenge die Lösezeit beeinflussen.",
+     "skill": "E",
+     "visual": "10"
+    },
+    {
+     "points": 100,
+     "question": "Für einen Topf braucht ihr einen Boden und einen Griff. Wählt jeweils einen geeigneten Werkstoff. Erklärt auch, warum Kunststoff trotz seiner geringen Wärmeleitung hier ausscheidet.",
+     "answer": "Aluminium leitet die Wärme gut zum Essen. Holz leitet wenig Wärme zur Hand und verträgt hier 90 °C. Der Kunststoff kann am Griff bereits erweichen.",
+     "skill": "B",
+     "visual": "11"
+    }
+   ]
+  },
+  {
+   "name": "Teilchenmodell",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welches Bild zeigt ein Gas? Nennt ein Merkmal.",
+     "answer": "B. Die Teilchen haben im Vergleich zu ihrer Größe große Abstände.",
+     "skill": "S",
+     "visual": "@gas"
+    },
+    {
+     "points": 40,
+     "question": "Wie heißen die beiden Übergänge in Pfeilrichtung?",
+     "answer": "1 ist Schmelzen, 2 ist Verdampfen.",
+     "skill": "K",
+     "visual": "12"
+    },
+    {
+     "points": 60,
+     "question": "Ein Duft breitet sich auch in ruhender Luft aus. Erklärt das mit dem Teilchenmodell.",
+     "answer": "Duftteilchen bewegen sich ungeordnet und stoßen mit Luftteilchen zusammen. So verteilen sie sich durch Diffusion im Raum.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Eine verschlossene Spritze enthält Luft. Der Kolben wird hineingedrückt. Welches Modell passt? Begründet mit zwei Merkmalen.",
+     "answer": "A. Die Teilchenzahl bleibt gleich und die Abstände werden kleiner. Die Teilchen selbst schrumpfen nicht.",
+     "skill": "E",
+     "visual": "@piston"
+    },
+    {
+     "points": 100,
+     "question": "„Außen am kalten, dichten Glas sind Tropfen. Das Wasser ist durch die Glaswand gewandert.“ Korrigiert die Erklärung auf Stoff- und Teilchenebene.",
+     "answer": "Wasserdampf aus der Raumluft kondensiert am kalten Glas. Wassermoleküle geben dort Energie ab und lagern sich dichter zu flüssigem Wasser zusammen.",
+     "skill": "K",
+     "visual": ""
+    }
+   ]
+  },
+  {
+   "name": "Gemische trennen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welches Gerät hält beim Filtrieren von Sandwasser den Sand zurück?",
+     "answer": "Das Filterpapier. Die Sandkörner sind größer als seine Poren.",
+     "skill": "S",
+     "visual": "@filter"
+    },
+    {
+     "points": 40,
+     "question": "Ordnet die Gemische den Begriffen homogen und heterogen zu.",
+     "answer": "Die klare Salzlösung ist homogen. Öl und Wasser bilden zwei Phasen, das Gemisch ist heterogen.",
+     "skill": "S",
+     "visual": "13"
+    },
+    {
+     "points": 60,
+     "question": "Warum bleibt nach dem Filtrieren von Salzwasser kein Salz im Filter zurück?",
+     "answer": "Die gelösten Salzteilchen sind so klein, dass sie mit dem Wasser durch die Poren gelangen.",
+     "skill": "E",
+     "visual": ""
+    },
+    {
+     "points": 80,
+     "question": "Ihr sollt Sand und Salz getrennt zurückgewinnen. Beschreibt die Schritte und nennt die jeweils genutzte Eigenschaft.",
+     "answer": "Wasser zugeben, nur Salz löst sich gut. Filtrieren, die groben Sandkörner bleiben zurück. Sand trocknen und Wasser aus dem Filtrat verdunsten lassen. Das Salz ist kaum flüchtig.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 100,
+     "question": "Auf einer Insel soll aus Meerwasser salzarmes Wasser gewonnen werden. Bewertet die Vorschläge und ergänzt den passenden Aufbau um einen entscheidenden Schritt.",
+     "answer": "B eignet sich, wenn der Dampf abgekühlt und als flüssiges Wasser aufgefangen wird. Das Salz bleibt zurück. Bei A passieren gelöste Salzteilchen den Filter.",
+     "skill": "B",
+     "visual": "14"
+    }
+   ]
+  },
+  {
+   "name": "Reaktionen",
+   "items": [
+    {
+     "points": 20,
+     "question": "Bei welchem Vorgang entsteht ein neuer Stoff? Nennt ihn.",
+     "answer": "Beim Rosten entsteht Rost. Geschmolzenes Eis ist weiterhin Wasser.",
+     "skill": "S",
+     "visual": "15"
+    },
+    {
+     "points": 40,
+     "question": "Formuliert das Reaktionsschema in Worten. Magnesium reagiert mit Sauerstoff zu Magnesiumoxid.",
+     "answer": "Magnesium + Sauerstoff → Magnesiumoxid. Links stehen die Ausgangsstoffe, rechts das Produkt.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "Die Temperatur der Mischung steigt ohne äußere Heizung. Ordnet den Vorgang energetisch ein und begründet.",
+     "answer": "Der Vorgang ist exotherm. Die frei werdende Energie erwärmt die Mischung und das Gefäß.",
+     "skill": "E",
+     "visual": "16"
+    },
+    {
+     "points": 80,
+     "question": "Eisenwolle reagiert an der Luft vollständig zu Eisenoxid. Erklärt die Massenzunahme und berechnet die Masse des aufgenommenen Stoffes.",
+     "answer": "Sauerstoff aus der Luft wird gebunden. 8,0 g − 5,6 g = 2,4 g Sauerstoff sind hinzugekommen.",
+     "skill": "S",
+     "visual": "17"
+    },
+    {
+     "points": 100,
+     "question": "Bei einer Reaktion entsteht ein Gas. Erklärt die Messwerte und sagt voraus, was die Waage nach dem Öffnen von B anzeigt, wenn Gas entweicht.",
+     "answer": "Bei A entweicht Gas, bei B bleibt es im gewogenen System. Nach dem Öffnen sinkt die Anzeige bei B unter 150 g. Die Masse aller Stoffe einschließlich des entwichenen Gases bleibt erhalten.",
+     "skill": "E",
+     "visual": "18"
+    }
+   ]
+  },
+  {
+   "name": "Luft & Verbrennung",
+   "items": [
+    {
+     "points": 20,
+     "question": "Welches Gas macht den größten Anteil der trockenen Luft aus?",
+     "answer": "Stickstoff mit rund 78 Volumenprozent.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 40,
+     "question": "Was weist eine positive Glimmspanprobe nach? Beschreibt die Beobachtung.",
+     "answer": "Ein glimmender Holzspan flammt wieder auf. Das spricht für einen erhöhten Sauerstoffanteil.",
+     "skill": "K",
+     "visual": ""
+    },
+    {
+     "points": 60,
+     "question": "In einem Modellversuch wird der Sauerstoff aus trockener Luft vollständig gebunden. Berechnet seinen Volumenanteil bei gleicher Temperatur und gleichem Druck.",
+     "answer": "100 ml − 79 ml = 21 ml. Der Anteil beträgt 21 ml : 100 ml = 21 %.",
+     "skill": "E",
+     "visual": "76"
+    },
+    {
+     "points": 80,
+     "question": "Eine Kerze unter einem Glas erlischt. „Jetzt ist im Glas gar kein Gas mehr.“ Erklärt den Fehler.",
+     "answer": "Die Sauerstoffkonzentration sinkt so weit, dass die Flamme erlischt. Unter anderem Stickstoff, Kohlenstoffdioxid und Restsauerstoff bleiben zurück.",
+     "skill": "S",
+     "visual": ""
+    },
+    {
+     "points": 100,
+     "question": "Ein Baumarkt wirbt mit „Stahl kann nicht brennen“. Bewertet die Aussage mit den Beobachtungen und erklärt den Unterschied.",
+     "answer": "Die pauschale Aussage ist falsch. Bei gleicher Masse bietet feine Stahlwolle der Luft eine größere Oberfläche. Mehr Eisen kann gleichzeitig mit Sauerstoff reagieren.",
+     "skill": "B",
+     "visual": "77"
+    }
+   ]
+  }
+ ]
+};
+let grade=null, categories=[];
+const levels=[20,40,60,80,100];
+const timeByPoints={20:30,40:45,60:60,80:90,100:120};
+const tileColors=['#fff2a1','#f9d776','#f4ac63','#ee8c78','#e86574'];
+const $=id=>document.getElementById(id);
+let current=null, seconds=0, allotted=0, timer=null, deadline=0;
+function teamName(i){return String(state.names[i]||('Team '+(i+1)));}
+function activeTeam(){return current?(current.chooser+current.attempt)%n:state.turn;}
+function renderTeams(){const root=$('teams');while(root.firstChild)root.removeChild(root.firstChild);for(let i=0;i<n;i++){const card=document.createElement('div');card.className='team'+(i===activeTeam()?' active':'');const input=document.createElement('input');input.type='text';input.value=teamName(i);input.maxLength=24;input.setAttribute('aria-label','Name von Team '+(i+1));input.disabled=!!current;input.addEventListener('change',()=>{state.names[i]=input.value.trim()||('Team '+(i+1));input.value=teamName(i);save();score.setAttribute('aria-label',teamName(i)+' · '+state.scores[i]+' Punkte ändern');renderBoard();});const score=document.createElement('button');score.onclick=()=>editPoints(i);score.setAttribute('aria-label',teamName(i)+' · '+state.scores[i]+' Punkte ändern');score.className='score';score.textContent=state.scores[i];const caption=document.createElement('small');caption.textContent=i===activeTeam()&&!(current?.finished)&&Object.keys(state.used).length<categories.length*5?(current?'Antwortrecht':'Wählt das nächste Feld'):'Punkte';card.append(input,score,caption);root.append(card);}}
+function renderBoard(){const total=categories.length*5;const g=$('grid');while(g.firstChild)g.removeChild(g.firstChild);let done=0;categories.forEach((cat,ci)=>{const col=document.createElement('section');col.className='category';const name=document.createElement('h2');name.className='catname';name.textContent=cat.name;col.append(name);cat.items.forEach((item,ri)=>{const key=ci+'-'+ri;const used=Object.prototype.hasOwnProperty.call(state.used,key);if(used)done++;const b=document.createElement('button');b.type='button';b.className='tile';b.style.setProperty('--tile',tileColors[ri]);b.textContent=used?'✓':item.points;b.disabled=used;b.setAttribute('aria-label',cat.name+' '+item.points+' Punkte'+(used?', gespielt':''));b.addEventListener('click',()=>openQuestion(ci,ri));col.append(b);});g.append(col);});$('turn').textContent=done===total?'Alle Felder gespielt.':teamName(state.turn)+' ist am Zug.';$('progress').textContent=done+' / '+total+' gespielt';$('end').hidden=done!==total;if(done===total){const high=Math.max(...state.scores);const winners=state.names.map((_,i)=>i).filter(i=>state.scores[i]===high).map(teamName);$('end').textContent=winners.length===1?'Gewonnen: '+winners[0]+' mit '+high+' Punkten!':'Gleichstand: '+winners.join(' und ')+' mit '+high+' Punkten.';}}
+function renderClock(){const m=Math.floor(seconds/60),s=seconds%60;$('clock').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('clock').classList.toggle('expired',seconds===0);$('startTimer').textContent=timer?'Pause':(seconds===0?'Zeit abgelaufen':'Start');$('startTimer').disabled=seconds===0;}
+function syncTime(){if(timer)seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));}
+function stopTimer(){syncTime();if(timer)clearInterval(timer);timer=null;renderClock();}
+function startTimer(){if(timer){stopTimer();return;}if(seconds<=0||!current||current.finished)return;deadline=Date.now()+seconds*1000;timer=setInterval(()=>{syncTime();if(seconds===0)stopTimer();else renderClock();},150);renderClock();}
+function setTime(n){stopTimer();allotted=n;seconds=n;renderClock();}
+function openQuestion(ci,ri){if(current)return;const item=categories[ci].items[ri];current={ci,ri,item,chooser:state.turn,attempt:0,finished:false};$('board').hidden=true;$('question').hidden=false;document.body.classList.add('question-open');$('qcat').textContent=categories[ci].name+' · '+item.points+' Punkte';$('qtext').textContent=item.question;$('qtext').classList.toggle('with-visual',!!item.visual);$('qbody').classList.toggle('has-visual',!!item.visual);$('visual').hidden=!item.visual;$('visualPanel').hidden=!item.visual;$('visual').innerHTML=visuals[item.visual] || '';$('qbody').classList.remove('visual-expanded');$('enlargeVisual').hidden=!item.visual;$('enlargeVisual').textContent='Darstellung vergrößern';$('enlargeVisual').setAttribute('aria-pressed','false');$('answer').hidden=true;$('result').hidden=true;$('back').hidden=true;$('attemptActions').hidden=false;$('timerControls').hidden=false;setTime(timeByPoints[item.points]);renderAttempt();window.scrollTo(0,0);}
+function renderAttempt(){renderTeams();$('attempt').textContent=teamName(activeTeam())+' antwortet · Versuch '+(current.attempt+1)+' von '+n;$('pass').textContent=current.attempt===n-1?'Falsch · auflösen':'Falsch · weitergeben';}
+function finish(winner,award=current.item.points){if(!current||current.finished)return;const i=current.item;const key=current.ci+'-'+current.ri;stopTimer();current.finished=true;if(winner!==null)state.scores[winner]+=award;state.used[key]=winner;state.turn=(current.chooser+1)%n;save();$('answerText').textContent=i.answer;$('answer').hidden=false;$('result').textContent=winner===null?'Keine Punkte für diese Frage.':teamName(winner)+' erhält '+award+(award===1?' Punkt!':' Punkte!');$('result').hidden=false;$('attemptActions').hidden=true;$('timerControls').hidden=true;$('back').hidden=false;renderTeams();requestAnimationFrame(()=>{if($('back').getBoundingClientRect().bottom>window.innerHeight){$('answer').scrollIntoView({block:'start',behavior:'auto'});}});}
+$('startTimer').addEventListener('click',startTimer);$('resetTimer').addEventListener('click',()=>setTime(allotted));$('extra').addEventListener('click',()=>{if(current&&!current.finished){syncTime();seconds+=30;if(timer)deadline+=30000;renderClock();}});
+$('correct').addEventListener('click',()=>{if(current&&!current.finished)finish(activeTeam());});$('pass').addEventListener('click',()=>{if(!current||current.finished)return;if(current.attempt===n-1){finish(null);return;}current.attempt++;setTime(30);renderAttempt();});$('reveal').addEventListener('click',()=>finish(null));$('back').addEventListener('click',()=>{if(!current||!current.finished)return;current=null;$('question').hidden=true;$('board').hidden=false;document.body.classList.remove('question-open');renderTeams();renderBoard();window.scrollTo(0,0);});$('restart').addEventListener('click',()=>{if(!grade)return;if(!confirm('Alle Punkte und gespielten Felder zurücksetzen?'))return;stopTimer();current=null;state.scores=[0,0,0];state.used={};state.turn=0;save();$('question').hidden=true;$('board').hidden=false;document.body.classList.remove('question-open');renderTeams();renderBoard();window.scrollTo(0,0);});
+$('textSize').addEventListener('click',()=>{const on=document.documentElement.classList.toggle('text-large');$('textSize').setAttribute('aria-pressed',String(on));$('textSize').textContent=on?'A− Schrift':'A+ Schrift';});
+const fsRoot=document.documentElement;const enterFS=fsRoot.requestFullscreen||fsRoot.webkitRequestFullscreen;const leaveFS=document.exitFullscreen||document.webkitExitFullscreen;const fsActive=()=>document.fullscreenElement||document.webkitFullscreenElement;const fsAllowed=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+$('fullscreen').hidden=!(enterFS&&leaveFS&&fsAllowed);$('fullscreen').addEventListener('click',async()=>{try{if(fsActive())await leaveFS.call(document);else await enterFS.call(fsRoot);}catch(e){alert('Vollbild ist in diesem Browser nicht verfügbar. Das Quiz funktioniert auch ohne Vollbild.');}});function updateFS(){$('fullscreen').textContent=fsActive()?'Vollbild beenden':'Vollbild';}document.addEventListener('fullscreenchange',updateFS);document.addEventListener('webkitfullscreenchange',updateFS);
+// Diagramme: lokal eingebettete SVGs, ohne Bibliotheken oder Internetzugriff.
+const visuals={
+ "@gas": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"A dicht geordnet, B weit verteilt\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M25 25V185H245V25Z M295 25V185H515V25Z\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"135\" y=\"217\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">A</text><text x=\"405\" y=\"217\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">B</text><circle cx=\"59\" cy=\"168\" r=\"14\" fill=\"#008781\"/><circle cx=\"89\" cy=\"168\" r=\"14\" fill=\"#008781\"/><circle cx=\"119\" cy=\"168\" r=\"14\" fill=\"#008781\"/><circle cx=\"149\" cy=\"168\" r=\"14\" fill=\"#008781\"/><circle cx=\"179\" cy=\"168\" r=\"14\" fill=\"#008781\"/><circle cx=\"209\" cy=\"168\" r=\"14\" fill=\"#008781\"/><circle cx=\"59\" cy=\"139\" r=\"14\" fill=\"#008781\"/><circle cx=\"89\" cy=\"139\" r=\"14\" fill=\"#008781\"/><circle cx=\"119\" cy=\"139\" r=\"14\" fill=\"#008781\"/><circle cx=\"149\" cy=\"139\" r=\"14\" fill=\"#008781\"/><circle cx=\"179\" cy=\"139\" r=\"14\" fill=\"#008781\"/><circle cx=\"209\" cy=\"139\" r=\"14\" fill=\"#008781\"/><circle cx=\"320\" cy=\"50\" r=\"14\" fill=\"#008781\"/><circle cx=\"400\" cy=\"60\" r=\"14\" fill=\"#008781\"/><circle cx=\"480\" cy=\"48\" r=\"14\" fill=\"#008781\"/><circle cx=\"358\" cy=\"90\" r=\"14\" fill=\"#008781\"/><circle cx=\"440\" cy=\"102\" r=\"14\" fill=\"#008781\"/><circle cx=\"323\" cy=\"133\" r=\"14\" fill=\"#008781\"/><circle cx=\"370\" cy=\"151\" r=\"14\" fill=\"#008781\"/><circle cx=\"490\" cy=\"150\" r=\"14\" fill=\"#008781\"/><circle cx=\"410\" cy=\"130\" r=\"14\" fill=\"#008781\"/><circle cx=\"453\" cy=\"165\" r=\"14\" fill=\"#008781\"/><circle cx=\"490\" cy=\"92\" r=\"14\" fill=\"#008781\"/><circle cx=\"365\" cy=\"46\" r=\"14\" fill=\"#008781\"/></g></svg>",
+ "@piston": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"Neun Teilchen je Spritze. In B sind die Teilchen kleiner.\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M20 20v155h140V20Z M20 33h140 m-70 0V6\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"213\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">vorher</text><circle cx=\"43\" cy=\"68.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"90\" cy=\"68.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"137\" cy=\"68.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"43\" cy=\"104.0\" r=\"10\" fill=\"#008781\"/><circle cx=\"90\" cy=\"104.0\" r=\"10\" fill=\"#008781\"/><circle cx=\"137\" cy=\"104.0\" r=\"10\" fill=\"#008781\"/><circle cx=\"43\" cy=\"139.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"90\" cy=\"139.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"137\" cy=\"139.5\" r=\"10\" fill=\"#008781\"/><path d=\"M200 20v155h140V20Z M200 89h140 m-70 0V6\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"270\" y=\"213\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">A</text><circle cx=\"223\" cy=\"110.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"270\" cy=\"110.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"317\" cy=\"110.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"223\" cy=\"132.0\" r=\"10\" fill=\"#008781\"/><circle cx=\"270\" cy=\"132.0\" r=\"10\" fill=\"#008781\"/><circle cx=\"317\" cy=\"132.0\" r=\"10\" fill=\"#008781\"/><circle cx=\"223\" cy=\"153.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"270\" cy=\"153.5\" r=\"10\" fill=\"#008781\"/><circle cx=\"317\" cy=\"153.5\" r=\"10\" fill=\"#008781\"/><path d=\"M380 20v155h140V20Z M380 89h140 m-70 0V6\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"450\" y=\"213\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">B</text><circle cx=\"403\" cy=\"110.5\" r=\"5\" fill=\"#008781\"/><circle cx=\"450\" cy=\"110.5\" r=\"5\" fill=\"#008781\"/><circle cx=\"497\" cy=\"110.5\" r=\"5\" fill=\"#008781\"/><circle cx=\"403\" cy=\"132.0\" r=\"5\" fill=\"#008781\"/><circle cx=\"450\" cy=\"132.0\" r=\"5\" fill=\"#008781\"/><circle cx=\"497\" cy=\"132.0\" r=\"5\" fill=\"#008781\"/><circle cx=\"403\" cy=\"153.5\" r=\"5\" fill=\"#008781\"/><circle cx=\"450\" cy=\"153.5\" r=\"5\" fill=\"#008781\"/><circle cx=\"497\" cy=\"153.5\" r=\"5\" fill=\"#008781\"/></g></svg>",
+ "@filter": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"Trichter mit gefaltetem Einsatz und Auffanggefäß\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M140 15L250 115V155 M400 15L290 115V155 M185 140V222H355V140\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M174 24L270 108L366 24\" fill=\"none\" stroke=\"#b16c17\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"235\" cy=\"68\" r=\"5\" fill=\"#b16c17\"/><circle cx=\"247\" cy=\"77\" r=\"5\" fill=\"#b16c17\"/><circle cx=\"259\" cy=\"86\" r=\"5\" fill=\"#b16c17\"/><circle cx=\"271\" cy=\"95\" r=\"5\" fill=\"#b16c17\"/><circle cx=\"283\" cy=\"86\" r=\"5\" fill=\"#b16c17\"/><circle cx=\"295\" cy=\"77\" r=\"5\" fill=\"#b16c17\"/><circle cx=\"307\" cy=\"68\" r=\"5\" fill=\"#b16c17\"/><path d=\"M188 197H352\" fill=\"none\" stroke=\"#009fbc\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"270\" cy=\"175\" r=\"7\" fill=\"#009fbc\"/></g></svg>",
+ "@metal": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"Positive Zentren mit kleinen Punkten in den Zwischenräumen\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><circle cx=\"61\" cy=\"45\" r=\"24\" fill=\"#95c9ed\"/><text x=\"61\" y=\"52\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"103\" cy=\"32\" r=\"6\" fill=\"#008781\"/><circle cx=\"61\" cy=\"119\" r=\"24\" fill=\"#95c9ed\"/><text x=\"61\" y=\"126\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"103\" cy=\"106\" r=\"6\" fill=\"#008781\"/><circle cx=\"61\" cy=\"193\" r=\"24\" fill=\"#95c9ed\"/><text x=\"61\" y=\"200\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"103\" cy=\"180\" r=\"6\" fill=\"#008781\"/><circle cx=\"144\" cy=\"45\" r=\"24\" fill=\"#95c9ed\"/><text x=\"144\" y=\"52\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"186\" cy=\"32\" r=\"6\" fill=\"#008781\"/><circle cx=\"144\" cy=\"119\" r=\"24\" fill=\"#95c9ed\"/><text x=\"144\" y=\"126\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"186\" cy=\"106\" r=\"6\" fill=\"#008781\"/><circle cx=\"144\" cy=\"193\" r=\"24\" fill=\"#95c9ed\"/><text x=\"144\" y=\"200\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"186\" cy=\"180\" r=\"6\" fill=\"#008781\"/><circle cx=\"227\" cy=\"45\" r=\"24\" fill=\"#95c9ed\"/><text x=\"227\" y=\"52\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"269\" cy=\"32\" r=\"6\" fill=\"#008781\"/><circle cx=\"227\" cy=\"119\" r=\"24\" fill=\"#95c9ed\"/><text x=\"227\" y=\"126\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"269\" cy=\"106\" r=\"6\" fill=\"#008781\"/><circle cx=\"227\" cy=\"193\" r=\"24\" fill=\"#95c9ed\"/><text x=\"227\" y=\"200\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"269\" cy=\"180\" r=\"6\" fill=\"#008781\"/><circle cx=\"310\" cy=\"45\" r=\"24\" fill=\"#95c9ed\"/><text x=\"310\" y=\"52\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"352\" cy=\"32\" r=\"6\" fill=\"#008781\"/><circle cx=\"310\" cy=\"119\" r=\"24\" fill=\"#95c9ed\"/><text x=\"310\" y=\"126\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"352\" cy=\"106\" r=\"6\" fill=\"#008781\"/><circle cx=\"310\" cy=\"193\" r=\"24\" fill=\"#95c9ed\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"352\" cy=\"180\" r=\"6\" fill=\"#008781\"/><circle cx=\"393\" cy=\"45\" r=\"24\" fill=\"#95c9ed\"/><text x=\"393\" y=\"52\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"435\" cy=\"32\" r=\"6\" fill=\"#008781\"/><circle cx=\"393\" cy=\"119\" r=\"24\" fill=\"#95c9ed\"/><text x=\"393\" y=\"126\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"435\" cy=\"106\" r=\"6\" fill=\"#008781\"/><circle cx=\"393\" cy=\"193\" r=\"24\" fill=\"#95c9ed\"/><text x=\"393\" y=\"200\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"435\" cy=\"180\" r=\"6\" fill=\"#008781\"/><circle cx=\"476\" cy=\"45\" r=\"24\" fill=\"#95c9ed\"/><text x=\"476\" y=\"52\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"518\" cy=\"32\" r=\"6\" fill=\"#008781\"/><circle cx=\"476\" cy=\"119\" r=\"24\" fill=\"#95c9ed\"/><text x=\"476\" y=\"126\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"518\" cy=\"106\" r=\"6\" fill=\"#008781\"/><circle cx=\"476\" cy=\"193\" r=\"24\" fill=\"#95c9ed\"/><text x=\"476\" y=\"200\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">+</text><circle cx=\"518\" cy=\"180\" r=\"6\" fill=\"#008781\"/></g></svg>",
+ "@dipole": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"Lineares CO₂ und gewinkeltes Wasser\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M63 97H220M63 106H220 M325 139L395 82L465 139\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"49\" y=\"109\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">O</text><text x=\"143\" y=\"109\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">C</text><text x=\"233\" y=\"109\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">O</text><text x=\"310\" y=\"157\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">H</text><text x=\"395\" y=\"71\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">O</text><text x=\"478\" y=\"157\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">H</text><text x=\"135\" y=\"210\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">CO₂</text><text x=\"397\" y=\"210\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">H₂O</text></g></svg>",
+ "@poly": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"A getrennte Ketten, B Ketten mit Querverbindungen\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M34 48q50 -36 100 0t100 0\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M34 107q50 -36 100 0t100 0\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M34 166q50 -36 100 0t100 0\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M305 48q50 -36 100 0t100 0\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M305 107q50 -36 100 0t100 0\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M305 166q50 -36 100 0t100 0\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M355 30V148M455 66V184M405 48V166M321 38V97M491 117V176\" fill=\"none\" stroke=\"#aa5714\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"135\" y=\"222\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">A</text><text x=\"405\" y=\"222\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">B</text></g></svg>",
+ "@energy": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"Enthalpieprofil der Reaktion\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M77 12V198H513\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M78 144H165C218 144 223 36 286 36S361 180 425 180H507\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"396\" y=\"226\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">Reaktionsverlauf</text><text x=\"162\" y=\"26\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">H in kJ/mol</text><text x=\"46\" y=\"42\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">90</text><path d=\"M75 36H286\" stroke=\"#345\" stroke-dasharray=\"5 5\"/><text x=\"46\" y=\"150\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">30</text><path d=\"M75 144H165\" stroke=\"#345\" stroke-dasharray=\"5 5\"/><text x=\"46\" y=\"186\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">10</text><path d=\"M75 180H425\" stroke=\"#345\" stroke-dasharray=\"5 5\"/></g></svg>",
+ "@barrier": "<svg viewBox=\"0 0 540 240\" role=\"img\" aria-label=\"Enthalpieprofil der Reaktion\"><g fill=\"#183554\" font-family=\"Arial,sans-serif\"><path d=\"M77 12V198H513\" fill=\"none\" stroke=\"#214069\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M78 144H165C218 144 223 36 286 36S361 180 425 180H507\" fill=\"none\" stroke=\"#007977\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"396\" y=\"226\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">Reaktionsverlauf</text><text x=\"162\" y=\"26\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">H in kJ/mol</text><path d=\"M172 144H286V36M278 46L286 36L294 46\" fill=\"none\" stroke=\"#b45021\" stroke-width=\"4\" stroke-linejoin=\"round\"/><text x=\"308\" y=\"98\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"600\">?</text></g></svg>",
+ "8": "<table class=\"math-table\"><tr><td colspan=\"1\">A · Es steigen Blasen auf.</td></tr><tr><td colspan=\"1\">B · Es entsteht Sauerstoff.</td></tr></table>",
+ "9": "<table class=\"math-table\"><tr><th colspan=\"1\">Masse</th><th colspan=\"1\">Volumen</th></tr><tr><td colspan=\"1\">54 g</td><td colspan=\"1\">20 cm³</td></tr><tr><td colspan=\"1\">Aluminium</td><td colspan=\"1\">2,7 g/cm³</td></tr><tr><td colspan=\"1\">Eisen</td><td colspan=\"1\">7,9 g/cm³</td></tr></table>",
+ "10": "<table class=\"math-table\"><tr><th colspan=\"1\">Glas</th><th colspan=\"1\">Wasser</th><th colspan=\"1\">Zucker</th></tr><tr><td colspan=\"1\">A</td><td colspan=\"1\">100 ml · 20 °C</td><td colspan=\"1\">5 g</td></tr><tr><td colspan=\"1\">B</td><td colspan=\"1\">100 ml · 50 °C</td><td colspan=\"1\">10 g</td></tr></table>",
+ "11": "<table class=\"math-table\"><tr><th colspan=\"1\">Werkstoff</th><th colspan=\"1\">Wärmeleitung</th></tr><tr><td colspan=\"1\">Aluminium</td><td colspan=\"1\">hoch</td></tr><tr><td colspan=\"1\">Holz</td><td colspan=\"1\">gering</td></tr><tr><td colspan=\"1\">Kunststoff</td><td colspan=\"1\">gering, weich ab 70 °C</td></tr><tr><td colspan=\"1\">Griff im Einsatz</td><td colspan=\"1\">bis 90 °C</td></tr></table>",
+ "12": "<table class=\"math-table\"><tr><td colspan=\"1\">1 · fest → flüssig</td></tr><tr><td colspan=\"1\">2 · flüssig → gasförmig</td></tr></table>",
+ "13": "<table class=\"math-table\"><tr><td colspan=\"1\">A · Klare Salzlösung</td></tr><tr><td colspan=\"1\">B · Öl über Wasser</td></tr></table>",
+ "14": "<table class=\"math-table\"><tr><td colspan=\"1\">A · Papierfilter</td></tr><tr><td colspan=\"1\">B · Wasser verdampfen</td></tr></table>",
+ "15": "<table class=\"math-table\"><tr><td colspan=\"1\">A · Eis schmilzt</td></tr><tr><td colspan=\"1\">B · Eisen rostet</td></tr></table>",
+ "16": "<table class=\"math-table\"><tr><th colspan=\"1\">vorher</th><th colspan=\"1\">nachher</th></tr><tr><td colspan=\"1\">21 °C</td><td colspan=\"1\">34 °C</td></tr></table>",
+ "17": "<table class=\"math-table\"><tr><th colspan=\"1\">Eisen</th><th colspan=\"1\">Eisenoxid</th></tr><tr><td colspan=\"1\">5,6 g</td><td colspan=\"1\">8,0 g</td></tr></table>",
+ "18": "<table class=\"math-table\"><tr><th colspan=\"1\">Gefäß</th><th colspan=\"1\">vorher</th><th colspan=\"1\">nachher</th></tr><tr><td colspan=\"1\">A · offen</td><td colspan=\"1\">150 g</td><td colspan=\"1\">148 g</td></tr><tr><td colspan=\"1\">B · dicht</td><td colspan=\"1\">150 g</td><td colspan=\"1\">150 g</td></tr></table>",
+ "19": "<table class=\"math-table\"><tr><td colspan=\"1\">Natrium-23</td></tr><tr><td colspan=\"1\">11 Protonen · 23 Kernteilchen</td></tr></table>",
+ "20": "<table class=\"math-table\"><tr><th colspan=\"1\">vorher</th><th colspan=\"1\">nachher</th></tr><tr><td colspan=\"1\">11 p⁺</td><td colspan=\"1\">11 p⁺</td></tr><tr><td colspan=\"1\">11 e⁻</td><td colspan=\"1\">? e⁻</td></tr></table>",
+ "21": "<table class=\"math-table\"><tr><td colspan=\"1\">Mg²⁺ und Cl⁻</td></tr></table>",
+ "22": "<table class=\"math-table\"><tr><th colspan=\"1\">NaCl</th><th colspan=\"1\">Stromleitung</th></tr><tr><td colspan=\"1\">fest</td><td colspan=\"1\">nein</td></tr><tr><td colspan=\"1\">geschmolzen</td><td colspan=\"1\">ja</td></tr></table>",
+ "23": "<table class=\"math-table\"><tr><td colspan=\"1\">Fe + CuCl₂ → FeCl₂ + Cu</td></tr></table>",
+ "24": "<table class=\"math-table\"><tr><td colspan=\"1\">Elektronenabgabe von leicht nach schwer</td></tr><tr><td colspan=\"1\">Zink → Eisen → Kupfer</td></tr></table>",
+ "25": "<table class=\"math-table\"><tr><td colspan=\"1\">H—H</td></tr></table>",
+ "26": "<table class=\"math-table\"><tr><td colspan=\"1\">H—O—H</td></tr><tr><td colspan=\"1\">Bindungsschema ohne freie Paare</td></tr></table>",
+ "27": "<table class=\"math-table\"><tr><th colspan=\"2\">H—Cl</th></tr><tr><td colspan=\"2\">Elektronegativität</td></tr><tr><td colspan=\"1\">H · 2,2</td><td colspan=\"1\">Cl · 3,2</td></tr></table>",
+ "28": "<table class=\"math-table\"><tr><th colspan=\"1\">bei Normaldruck</th><th colspan=\"1\">Siedepunkt</th></tr><tr><td colspan=\"1\">H₂O</td><td colspan=\"1\">100 °C</td></tr><tr><td colspan=\"1\">H₂S</td><td colspan=\"1\">−60 °C</td></tr></table>",
+ "29": "<table class=\"math-table\"><tr><th colspan=\"1\">A</th><th colspan=\"1\">B</th><th colspan=\"1\">C</th></tr><tr><td colspan=\"1\">pH 3</td><td colspan=\"1\">pH 7</td><td colspan=\"1\">pH 11</td></tr></table>",
+ "30": "<table class=\"math-table\"><tr><td colspan=\"1\">HCl + H₂O → H₃O⁺ + Cl⁻</td></tr></table>",
+ "31": "<table class=\"math-table\"><tr><td colspan=\"1\">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</td></tr></table>",
+ "32": "<table class=\"math-table\"><tr><th colspan=\"1\">Probe A</th><th colspan=\"1\">Probe B</th></tr><tr><td colspan=\"1\">pH 3</td><td colspan=\"1\">pH 5</td></tr></table>",
+ "33": "<table class=\"math-table\"><tr><th colspan=\"1\">Lösung</th><th colspan=\"1\">Volumen</th><th colspan=\"1\">c</th></tr><tr><td colspan=\"1\">HCl</td><td colspan=\"1\">20 ml</td><td colspan=\"1\">0,2 mol/l</td></tr><tr><td colspan=\"1\">NaOH</td><td colspan=\"1\">20 ml</td><td colspan=\"1\">0,1 mol/l</td></tr></table>",
+ "34": "<table class=\"math-table\"><tr><th colspan=\"1\">Probe</th><th colspan=\"1\">Leitfähigkeit</th></tr><tr><td colspan=\"1\">A</td><td colspan=\"1\">hoch</td></tr><tr><td colspan=\"1\">B</td><td colspan=\"1\">sehr gering</td></tr></table>",
+ "35": "<table class=\"math-table\"><tr><th colspan=\"1\">Calciumion</th><th colspan=\"1\">Chloridion</th></tr><tr><td colspan=\"1\">Ca²⁺</td><td colspan=\"1\">Cl⁻</td></tr></table>",
+ "36": "<table class=\"math-table\"><tr><td colspan=\"1\">„Fast alle Ionen entfernt!“</td></tr><tr><td colspan=\"1\">vorher · 520 µS/cm</td></tr><tr><td colspan=\"1\">nachher · 510 µS/cm</td></tr><tr><td colspan=\"1\">gleiche Temperatur</td></tr></table>",
+ "37": "<table class=\"math-table\"><tr><td colspan=\"1\">C₃H₈ · C₂H₅OH · CO₂</td></tr></table>",
+ "38": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₄ → C₂H₆ → C₃H₈</td></tr></table>",
+ "39": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₄ → C₂H₆ → C₃H₈ → ?</td></tr></table>",
+ "40": "<table class=\"math-table\"><tr><th colspan=\"1\">Alkan</th><th colspan=\"1\">Siedepunkt</th></tr><tr><td colspan=\"1\">Ethan</td><td colspan=\"1\">−89 °C</td></tr><tr><td colspan=\"1\">Propan</td><td colspan=\"1\">−42 °C</td></tr><tr><td colspan=\"1\">n-Butan</td><td colspan=\"1\">−0,5 °C</td></tr></table>",
+ "41": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₃–CH₂–OH</td></tr></table>",
+ "42": "<table class=\"math-table\"><tr><td colspan=\"1\">A · CH₃–CH₂–CHO</td></tr><tr><td colspan=\"1\">B · CH₃–CO–CH₃</td></tr></table>",
+ "43": "<table class=\"math-table\"><tr><td colspan=\"1\">C₃H₈O</td></tr></table>",
+ "44": "<table class=\"math-table\"><tr><td colspan=\"1\">A · CH₃–COOH</td></tr><tr><td colspan=\"1\">B · H–COO–CH₃</td></tr></table>",
+ "45": "<table class=\"math-table\"><tr><td colspan=\"1\">Ethanol · CH₃–CH₂–OH</td></tr><tr><td colspan=\"1\">Hexan · CH₃–(CH₂)₄–CH₃</td></tr></table>",
+ "46": "<table class=\"math-table\"><tr><td colspan=\"1\">Propan · CH₃–CH₂–CH₃</td></tr><tr><td colspan=\"1\">Propanal · CH₃–CH₂–CHO</td></tr><tr><td colspan=\"1\">Propan-1-ol · CH₃–CH₂–CH₂OH</td></tr></table>",
+ "47": "<table class=\"math-table\"><tr><th colspan=\"1\">Alkohol</th><th colspan=\"1\">Löslichkeit in Wasser</th></tr><tr><td colspan=\"1\">Ethanol</td><td colspan=\"1\">vollständig</td></tr><tr><td colspan=\"1\">Butan-1-ol</td><td colspan=\"1\">begrenzt</td></tr><tr><td colspan=\"1\">Octan-1-ol</td><td colspan=\"1\">sehr gering</td></tr></table>",
+ "48": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₃–CH₂–OH → ?</td></tr></table>",
+ "49": "<table class=\"math-table\"><tr><td colspan=\"1\">Ethansäure + Ethanol ⇌ ?</td></tr></table>",
+ "50": "<table class=\"math-table\"><tr><td colspan=\"1\">A · CH₃–CH₂–CH₂OH</td></tr><tr><td colspan=\"1\">B · CH₃–CH(OH)–CH₃</td></tr></table>",
+ "51": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₃–CH₂–C(=O)–O–CH₃</td></tr></table>",
+ "52": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₃–CH₂OH → CH₃–CHO</td></tr></table>",
+ "53": "<table class=\"math-table\"><tr><td colspan=\"1\">H₂N–CH₂–COOH</td></tr></table>",
+ "54": "<table class=\"math-table\"><tr><td colspan=\"1\">A · CH₃–(CH₂)₁₆–COOH</td></tr><tr><td colspan=\"1\">B · CH₃–(CH₂)₇–CH=CH–(CH₂)₇–COOH</td></tr></table>",
+ "55": "<table class=\"math-table\"><tr><th colspan=\"1\">Fettsäure</th><th colspan=\"1\">Schmelzpunkt</th></tr><tr><td colspan=\"1\">Stearinsäure · C18</td><td colspan=\"1\">69 °C</td></tr><tr><td colspan=\"1\">Ölsäure · C18, cis</td><td colspan=\"1\">13 °C</td></tr></table>",
+ "56": "<table class=\"math-table\"><tr><th colspan=\"1\">pro Riegel</th><th colspan=\"1\">Menge</th></tr><tr><td colspan=\"1\">Zucker</td><td colspan=\"1\">0 g</td></tr><tr><td colspan=\"1\">Fett</td><td colspan=\"1\">8 g</td></tr><tr><td colspan=\"1\">Brennwert Fett</td><td colspan=\"1\">37 kJ/g</td></tr></table>",
+ "57": "<table class=\"math-table\"><tr><td colspan=\"1\">M(NaCl) = 58,5 g/mol</td></tr></table>",
+ "58": "<table class=\"math-table\"><tr><td colspan=\"1\">C₂H₅OH + … O₂ → … CO₂ + … H₂O</td></tr></table>",
+ "59": "<table class=\"math-table\"><tr><th colspan=\"1\">Wasser</th><th colspan=\"1\">200 g</th></tr><tr><td colspan=\"1\">Temperatur</td><td colspan=\"1\">20 → 35 °C</td></tr><tr><td colspan=\"1\">c</td><td colspan=\"1\">4,2 J/(g·K)</td></tr></table>",
+ "60": "<table class=\"math-table\"><tr><th colspan=\"1\">Stoff</th><th colspan=\"1\">kJ/mol</th><th colspan=\"1\">g/mol</th></tr><tr><td colspan=\"1\">Ethanol</td><td colspan=\"1\">1370</td><td colspan=\"1\">46</td></tr><tr><td colspan=\"1\">Methan</td><td colspan=\"1\">890</td><td colspan=\"1\">16</td></tr></table>",
+ "61": "<table class=\"math-table\"><tr><td colspan=\"1\">³⁵Cl · ³⁷Cl</td></tr><tr><td colspan=\"1\">Ordnungszahl 17</td></tr></table>",
+ "62": "<table class=\"math-table\"><tr><th colspan=\"1\">Isotop</th><th colspan=\"1\">Anteil, gerundet</th></tr><tr><td colspan=\"1\">³⁵Cl</td><td colspan=\"1\">75 %</td></tr><tr><td colspan=\"1\">³⁷Cl</td><td colspan=\"1\">25 %</td></tr></table>",
+ "63": "<table class=\"math-table\"><tr><th colspan=\"1\">NaCl</th><th colspan=\"1\">CaCl₂</th></tr><tr><td colspan=\"1\">0,10 mol/l</td><td colspan=\"1\">0,10 mol/l</td></tr></table>",
+ "64": "<table class=\"math-table\"><tr><td colspan=\"1\">–C(=O)–NH–</td></tr></table>",
+ "65": "<table class=\"math-table\"><tr><td colspan=\"1\">A · [–CH₂–CH₂–]ₙ</td></tr><tr><td colspan=\"1\">B · [–O–CH₂–C(=O)–]ₙ</td></tr></table>",
+ "66": "<table class=\"math-table\"><tr><th colspan=\"1\">Material</th><th colspan=\"1\">bis</th><th colspan=\"1\">Rezyklat</th></tr><tr><td colspan=\"1\">A</td><td colspan=\"1\">60 °C</td><td colspan=\"1\">90 %</td></tr><tr><td colspan=\"1\">B</td><td colspan=\"1\">95 °C</td><td colspan=\"1\">40 %</td></tr></table>",
+ "67": "<table class=\"math-table\"><tr><td colspan=\"1\">CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺</td></tr></table>",
+ "68": "<table class=\"math-table\"><tr><td colspan=\"1\">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</td></tr></table>",
+ "69": "<table class=\"math-table\"><tr><td colspan=\"1\">c(H₃O⁺) = 1,0 · 10⁻³ mol/l</td></tr></table>",
+ "70": "<table class=\"math-table\"><tr><th colspan=\"1\">je 0,010 mol/l</th><th colspan=\"1\">pH</th></tr><tr><td colspan=\"1\">Salzsäure</td><td colspan=\"1\">2,0</td></tr><tr><td colspan=\"1\">Ethansäure</td><td colspan=\"1\">3,4</td></tr></table>",
+ "71": "<table class=\"math-table\"><tr><th colspan=\"1\">min</th><th colspan=\"1\">A in mol/l</th><th colspan=\"1\">B in mol/l</th></tr><tr><td colspan=\"1\">0</td><td colspan=\"1\">1,0</td><td colspan=\"1\">0,0</td></tr><tr><td colspan=\"1\">2</td><td colspan=\"1\">0,5</td><td colspan=\"1\">0,5</td></tr><tr><td colspan=\"1\">4</td><td colspan=\"1\">0,3</td><td colspan=\"1\">0,7</td></tr><tr><td colspan=\"1\">6</td><td colspan=\"1\">0,3</td><td colspan=\"1\">0,7</td></tr><tr><td colspan=\"1\">8</td><td colspan=\"1\">0,3</td><td colspan=\"1\">0,7</td></tr></table>",
+ "72": "<table class=\"math-table\"><tr><td colspan=\"1\">N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)</td></tr><tr><td colspan=\"1\">ΔH &lt; 0</td></tr></table>",
+ "73": "<table class=\"math-table\"><tr><td colspan=\"1\">H₂ + I₂ ⇌ 2 HI</td></tr><tr><td colspan=\"1\">Kc = 16 · alle Stoffe gasförmig</td></tr><tr><td colspan=\"1\">c(H₂) = c(I₂) = 1 mol/l</td></tr><tr><td colspan=\"1\">c(HI) = 2 mol/l</td></tr></table>",
+ "74": "<table class=\"math-table\"><tr><td colspan=\"1\">C + O₂ → CO₂ · −394 kJ/mol</td></tr><tr><td colspan=\"1\">CO + ½ O₂ → CO₂ · −283 kJ/mol</td></tr></table>",
+ "75": "<table class=\"math-table\"><tr><td colspan=\"1\">ΔH = −40 kJ/mol</td></tr><tr><td colspan=\"1\">ΔS = −100 J/(mol·K)</td></tr></table>",
+ "76": "<table class=\"math-table\"><tr><th colspan=\"1\">Luft vorher</th><th colspan=\"1\">Restgas</th></tr><tr><td colspan=\"1\">100 ml</td><td colspan=\"1\">79 ml</td></tr></table>",
+ "77": "<table class=\"math-table\"><tr><td colspan=\"1\">Stahlblock · keine sichtbare Reaktion</td></tr><tr><td colspan=\"1\">Feine Stahlwolle · glüht an Luft</td></tr><tr><td colspan=\"1\">Beide wurden erhitzt.</td></tr></table>"
+};
+$('enlargeVisual').addEventListener('click',()=>{const on=$('qbody').classList.toggle('visual-expanded');$('enlargeVisual').setAttribute('aria-pressed',String(on));$('enlargeVisual').textContent=on?'Darstellung verkleinern':'Darstellung vergrößern';if(on) $('visualPanel').scrollIntoView({block:'nearest',behavior:'auto'});});
+const bank={};
+for(const g of ['9','10','11','12']) questionSets[g].forEach((cat,i)=>bank[g+'-'+i]=cat);
+bank['9-5']=questionSets['9L'][4];
+const preset=g=>[0,1,2,3,4].map(i=>g+'-'+i);
+const keyName='chemie-mix-v2';
+let games=[],selected=preset(9),n=3,state=null;
+function storeGames(){try{localStorage.setItem(keyName,JSON.stringify(games))}catch(e){$('storage').textContent='Speichern nicht möglich. Die Spiele bleiben nur bis zum Schließen oder Neuladen verfügbar.'}}
+try{
+ const raw=localStorage.getItem(keyName);
+ if(raw)games=JSON.parse(raw);
+ else {
+ for(const g of ['9','9L','10','11','12']){
+ const old=JSON.parse(localStorage.getItem('grosser-preis-chemie'+g+'-v1')||'null');
+ if(old&&old.names?.length===3&&old.used&&old.scores?.length===3){
+ const ids=preset(parseInt(g));if(g==='9L')ids[4]='9-5';
+ games.push({...old,ids,title:'Klasse '+parseInt(g)+(g==='9L'?' · Luft':'')});
+ }}
+ storeGames();
+ }
+}catch(e){games=[];$('storage').textContent='Die Spiele bleiben in dieser Sitzung verfügbar.'}
+function save(){if(state)storeGames()}
+function el(tag,txt,cls){const node=document.createElement(tag);node.textContent=txt;if(cls)node.className=cls;return node}
+function button(node,txt,fn,on){const b=el('button',txt);b.type='button';b.onclick=fn;if(on!==undefined)b.setAttribute('aria-pressed',String(on));node.append(b);return b}
+function toggle(id){if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<5)selected.push(id);draw()}
+function draw(){
+ const full=selected.length===5;
+ $('templates').replaceChildren();$('pool').replaceChildren();$('picked').replaceChildren();
+ for(const g of [9,10,11,12]){
+ button($('templates'),'Klasse '+g,()=>{selected=preset(g);draw()},selected.join()===preset(g).join());
+ const list=el('div','','options');$('pool').append(el('b','Klasse '+g),list);
+ for(const id of Object.keys(bank).filter(x=>x.startsWith(g+'-'))){
+ const on=selected.includes(id);
+ const b=button(list,(on?'✓ ':'+ ')+bank[id].name,()=>toggle(id),on);b.disabled=full&&!on;
+ }}
+ $('count').textContent=selected.length+' von 5 gewählt · '+selected.length*5+' Fragen';
+ for(const id of selected)button($('picked'),id.split('-')[0]+' · '+bank[id].name+' ×',()=>toggle(id));
+ $('picked').append(el('span',full?'Zum Tauschen zuerst eine Kategorie mit × entfernen.':selected.length?'Die Auswahlreihenfolge bestimmt die Spalten.':'Wähle mindestens eine Kategorie.','sub'));
+ $('numbers').replaceChildren();
+ for(let i=2;i<=6;i++)button($('numbers'),i,()=>{n=i;draw()},n===i).setAttribute('aria-label',i+' Teams');
+ $('create').disabled=!selected.length;
+ const gs=[...new Set(selected.map(id=>id.split('-')[0]))];
+ $('titleInput').placeholder=(gs.length?'Klasse '+gs.join(' + '):'Chemie')+' · Spiel '+(games.length+1);
+ divide()
+}
+function divide(){
+ const k=$('size').valueAsNumber, r=k%n,m=Math.floor(k/n);
+ $('division').textContent=!$('size').value?'Die Aufteilung ist eine Orientierung für den Unterricht.':!Number.isInteger(k)||k<n||k>999?'Gib mindestens '+n+' Personen und höchstens 999 an.':r? r+' × '+(m+1)+' und '+(n-r)+' × '+m+' Personen':n+' Teams mit je '+m+' Personen';
+}
+$('size').oninput=divide;$('empty').onclick=()=>{selected=[];draw()};
+$('create').onclick=()=>{
+ if(!selected.length)return;
+ const game={title:$('titleInput').value.trim()||$('titleInput').placeholder,ids:[...selected],names:Array.from({length:n},(_,i)=>'Team '+(i+1)),scores:Array(n).fill(0),turn:0,used:{}};
+ games.unshift(game);storeGames();$('titleInput').value='';play(game);
+};
+function showMenu(){
+ if(current&&!current.finished&&!confirm('Frage verlassen? Das Feld bleibt ungespielt.'))return;
+ stopTimer();save();grade=null;current=null;state=null;document.body.classList.remove('question-open');
+ for(const id of ['question','board','teams','chooseGrade','restart'])$(id).hidden=true;
+ $('gradeTitle').textContent='Chemiequiz · Spiel vorbereiten';$('gradeMenu').hidden=false;
+ const list=$('saved');list.replaceChildren();
+ if(!games.length)list.append(el('p','Noch kein Spiel gespeichert.','sub'));
+ for(const game of games){
+ const a=el('article',''),row=el('div','','row');
+ const done=Object.keys(game.used).length;
+ a.append(el('b',game.title),el('p',game.names.length+' Teams · '+done+' / '+game.ids.length*5+' gespielt','sub'),el('p',game.ids.map(id=>bank[id].name).join(' · '),'sub'),row);
+ button(row,done===game.ids.length*5?'Ergebnis':'Fortsetzen',()=>play(game));
+ button(row,'Als Vorlage',()=>{selected=[...game.ids];n=game.names.length;$('titleInput').value='';draw();window.scrollTo(0,0)});
+ button(row,'Löschen',()=>{if(confirm('„'+game.title+'“ mit allen Punkten löschen?')){games=games.filter(g=>g!==game);storeGames();showMenu()}});
+ list.append(a);
+ }
+ draw();window.scrollTo(0,0)
+}
+function play(game){
+ state=game;grade=game.title;selected=[...state.ids];n=state.names.length;categories=selected.map(id=>bank[id]);current=null;
+ $('gradeTitle').textContent=grade;$('gradeMenu').hidden=true;
+ for(const id of ['chooseGrade','restart','teams','board'])$(id).hidden=false;
+ $('teams').style.setProperty('--teams',n);$('teams').style.setProperty('--mid',n<=3?n:n===4?2:3);
+ $('grid').style.setProperty('--cols',categories.length);$('grid').classList.toggle('single',categories.length===1);
+ renderTeams();renderBoard();window.scrollTo(0,0)
+}
+let editing,partial;
+function editPoints(i,part=false){
+ editing=i;partial=part;stopTimer();
+ const old=state.scores[i],max=part?current.item.points:99999999,box=$('amount');
+ $('mode').textContent=part?'Teilpunkte vergeben':'Punktestand ändern';
+ $('modalName').textContent=teamName(i);$('previous').textContent='Aktuell '+old+' Punkte';
+ $('amountLabel').textContent=part?'Punkte für diese Antwort (0 bis '+max+')':'Neuer Gesamtstand (auch negativ möglich)';
+ box.min=part?0:-99999999;box.max=max;box.value=part?max/2:old;
+ $('quick').replaceChildren();
+ for(const d of (part?[max/4,max/2,3*max/4]:[-20,-10,10,20])){
+ button($('quick'),part?d+' P.':(d>0?'+':'')+d,()=>{box.value=part?d:(Number(box.value)||0)+d;preview()})
+ }
+ $('apply').textContent=part?'Vergeben & auflösen':'Übernehmen';
+ preview();$('edit').showModal();box.focus();box.select();
+}
+function preview(){
+ const box=$('amount'),old=state.scores[editing],v=box.valueAsNumber;
+ $('after').textContent=box.validity.valid?'Gesamtstand danach: '+(partial?old+v:v)+' Punkte':'Bitte eine ganze Zahl im gültigen Bereich eingeben.';
+}
+$('amount').oninput=preview;$('cancel').onclick=()=>$('edit').close();
+$('scoreForm').onsubmit=e=>{
+ e.preventDefault();const v=$('amount').valueAsNumber;$('edit').close();
+ if(partial)finish(v===0?null:editing,v);
+ else {state.scores[editing]=v;save();renderTeams();renderBoard()}
+};
+$('partial').onclick=()=>editPoints(activeTeam(),true);
+$('chooseGrade').onclick=showMenu;showMenu();$('startup').hidden=true;
+</script></body></html>
